@@ -1,0 +1,201 @@
+Name,AccountName,LeadSource,Amount,StageName,CloseDate,Loss_Reason__c
+Opp 4321,Kade-Gandhi,Cold Call,461346,Closed Lost,2026-09-27,Competitor
+Opp 8145,Halder-Dhar,Referral,894178,Closed Won,2026-07-01,
+Opp 7901,"Parekh, Sami and Mishra",Referral,54383,Closed Won,2026-09-19,
+Opp 0574,"Bhagat, Palla and Bora",Trade Show,226216,Closed Lost,2026-11-25,Timing
+Opp 3368,"Ray, Dass and Sachar",Website,877175,Closed Lost,2026-10-05,Price
+Opp 4559,Bose-Lata,Referral,628972,Closed Won,2026-06-21,
+Opp 9310,Deep-Basak,Webinar,871532,Closed Lost,2026-06-29,Product Fit
+Opp 9087,Barman PLC,Webinar,272274,Closed Won,2026-07-25,
+Opp 1886,Goda-Singhal,Webinar,829233,Closed Lost,2026-10-07,Competitor
+Opp 9115,"Din, Kohli and Bhasin",Referral,723618,Closed Won,2026-07-19,
+Opp 7522,"Choudhury, Kaur and Gulati",Trade Show,157809,Closed Won,2026-07-01,
+Opp 1113,Swamy Inc,Webinar,97054,Closed Lost,2026-09-24,Product Fit
+Opp 1115,"Shere, Devi and Randhawa",Trade Show,187801,Closed Lost,2026-09-01,Price
+Opp 4804,Deol-Comar,Webinar,180738,Closed Won,2026-07-27,
+Opp 3885,Raghavan Inc,Cold Call,700760,Closed Lost,2026-08-22,Price
+Opp 4065,"Chhabra, Tata and Jain",Website,664094,Closed Won,2026-11-23,
+Opp 9990,Deol-Comar,Website,690479,Closed Lost,2026-06-10,Price
+Opp 3730,"Shere, Devi and Randhawa",Cold Call,266509,Closed Lost,2026-06-27,Competitor
+Opp 9209,"Tara, Varty and Mittal",Trade Show,678258,Closed Lost,2026-09-25,No Response
+Opp 1031,Mohan Ltd,Website,400520,Closed Lost,2026-08-02,No Response
+Opp 1680,"Tripathi, Barad and Sarkar",Referral,347604,Closed Won,2026-07-08,
+Opp 4735,Date PLC,Webinar,594675,Closed Won,2026-07-09,
+Opp 2678,"Kalita, Kashyap and Lad",Referral,555020,Closed Won,2026-10-27,
+Opp 4642,Prashad-Suresh,Webinar,263154,Closed Won,2026-06-16,
+Opp 5791,"Maharaj, Sarna and Sule",Website,723662,Closed Won,2026-06-28,
+Opp 2247,Joshi-Shanker,Cold Call,346080,Closed Won,2026-10-04,
+Opp 1196,Palla-Kunda,Cold Call,615163,Closed Won,2026-11-09,
+Opp 7438,More LLC,Referral,662711,Closed Lost,2026-07-10,Timing
+Opp 3472,"Kata, Hegde and Patel",Website,478644,Closed Lost,2026-07-02,Price
+Opp 0975,"Kale, Prakash and Ahluwalia",Website,214417,Closed Lost,2026-08-12,No Response
+Opp 8995,Dhingra LLC,Trade Show,78142,Closed Won,2026-07-24,
+Opp 8647,Sagar PLC,Website,763011,Closed Lost,2026-11-12,Timing
+Opp 0967,"Kale, Prakash and Ahluwalia",Website,127971,Closed Lost,2026-07-12,Product Fit
+Opp 7132,Mangal Inc,Cold Call,234267,Closed Lost,2026-11-09,Product Fit
+Opp 1122,Dash Ltd,Webinar,390327,Closed Lost,2026-09-10,Price
+Opp 6688,Chada and Sons,Trade Show,721709,Closed Lost,2026-10-03,Competitor
+Opp 0980,Chada-Bora,Website,148242,Closed Won,2026-07-27,
+Opp 2386,"Mitter, Kala and Varty",Webinar,674094,Closed Lost,2026-10-18,Product Fit
+Opp 1313,Sarraf-Garg,Referral,561976,Closed Lost,2026-08-03,Price
+Opp 6403,More LLC,Referral,818247,Closed Lost,2026-08-23,Competitor
+Opp 8667,Sachdeva-Bhakta,Trade Show,125548,Closed Lost,2026-07-12,Timing
+Opp 5394,"Char, Date and Sankaran",Referral,725268,Closed Lost,2026-12-05,No Response
+Opp 5571,"Sur, Kumer and Narayanan",Cold Call,76927,Closed Lost,2026-09-02,Product Fit
+Opp 6545,"Swamy, Choudhry and Bumb",Trade Show,290526,Closed Lost,2026-11-27,Price
+Opp 5122,"Das, Dugar and Narasimhan",Webinar,463345,Closed Won,2026-11-02,
+Opp 2005,"Kapoor, Patla and Suri",Webinar,423897,Closed Won,2026-07-16,
+Opp 9372,"Murty, Nagy and Sant",Webinar,639356,Closed Lost,2026-06-29,Competitor
+Opp 5354,Bhandari-Ganguly,Webinar,848347,Closed Lost,2026-09-04,No Response
+Opp 1628,Das PLC,Trade Show,781782,Closed Lost,2026-06-14,Price
+Opp 2814,Deep-Basak,Website,249080,Closed Won,2026-10-14,
+Opp 8903,"Din, Kohli and Bhasin",Trade Show,369071,Closed Lost,2026-10-06,Price
+Opp 9328,Choudhry Inc,Referral,341248,Closed Won,2026-09-21,
+Opp 7806,Biswas-Varghese,Website,795175,Closed Won,2026-09-11,
+Opp 9741,Pillay-Kaur,Webinar,371331,Closed Lost,2026-11-02,Competitor
+Opp 8258,Suri PLC,Webinar,577743,Closed Lost,2026-07-17,Competitor
+Opp 1795,Krish Ltd,Cold Call,131290,Closed Won,2026-09-02,
+Opp 5001,"Das, Dugar and Narasimhan",Referral,685281,Closed Won,2026-07-19,
+Opp 2700,"Patel, Barad and Gopal",Trade Show,293904,Closed Lost,2026-10-25,Price
+Opp 5787,"Choudhury, Kaur and Gulati",Trade Show,184041,Closed Lost,2026-06-29,Competitor
+Opp 6283,Naidu Inc,Trade Show,772049,Closed Lost,2026-07-03,Price
+Opp 8807,"Mandal, Gandhi and Saha",Referral,302009,Closed Lost,2026-06-27,No Response
+Opp 8181,Taneja-Choudhry,Webinar,365986,Closed Won,2026-06-21,
+Opp 5825,"Cherian, Bose and Ravel",Website,380536,Closed Lost,2026-06-10,Competitor
+Opp 5312,Thaker PLC,Trade Show,169879,Closed Lost,2026-10-06,No Response
+Opp 2239,"Wadhwa, Pant and Wagle",Referral,612511,Closed Lost,2026-10-31,Timing
+Opp 0654,"Parekh, Sami and Mishra",Webinar,252299,Closed Won,2026-11-12,
+Opp 4932,"Solanki, Patel and Morar",Trade Show,201695,Closed Lost,2026-11-30,Price
+Opp 4688,Sharma and Sons,Referral,855533,Closed Lost,2026-07-21,Timing
+Opp 9104,Solanki Group,Webinar,515553,Closed Lost,2026-06-26,Price
+Opp 8626,Goel-Mukherjee,Trade Show,676116,Closed Won,2026-09-12,
+Opp 0138,"Malhotra, Banik and Hari",Website,406765,Closed Won,2026-10-24,
+Opp 3322,Chander-Vasa,Cold Call,227961,Closed Lost,2026-10-23,No Response
+Opp 6620,Ahuja-Varkey,Trade Show,744804,Closed Lost,2026-10-28,Price
+Opp 1431,Tata-Din,Trade Show,595883,Closed Lost,2026-10-29,Competitor
+Opp 0465,"Maharaj, Sarna and Sule",Referral,836343,Closed Won,2026-06-21,
+Opp 7098,"Karnik, Dube and Kibe",Referral,530067,Closed Lost,2026-10-16,Timing
+Opp 9779,Choudhary-Babu,Webinar,866470,Closed Lost,2026-11-08,Competitor
+Opp 8328,Misra PLC,Referral,197068,Closed Lost,2026-09-19,Timing
+Opp 5925,Narasimhan-Naik,Webinar,190173,Closed Won,2026-09-12,
+Opp 5287,Tank-Rajan,Trade Show,715625,Closed Lost,2026-08-28,Product Fit
+Opp 5230,Chaudhry Group,Website,565947,Closed Won,2026-09-02,
+Opp 7199,"Thakkar, Natarajan and Warrior",Cold Call,717349,Closed Lost,2026-07-05,Competitor
+Opp 5993,Panchal PLC,Website,706361,Closed Lost,2026-07-26,Price
+Opp 8198,"Bail, Krish and Sami",Website,760830,Closed Lost,2026-11-24,Competitor
+Opp 0813,Prashad-Suresh,Website,217775,Closed Lost,2026-10-30,Product Fit
+Opp 2520,"Kala, Rao and Srinivas",Trade Show,666029,Closed Lost,2026-10-02,Competitor
+Opp 1112,Choudhry Inc,Referral,573706,Closed Lost,2026-08-07,No Response
+Opp 7782,Toor Group,Referral,833349,Closed Lost,2026-07-30,Price
+Opp 0226,"Solanki, Patel and Morar",Referral,731516,Closed Won,2026-09-21,
+Opp 3516,Mangal Inc,Webinar,610625,Closed Won,2026-11-15,
+Opp 1150,"Acharya, Dube and Sankaran",Cold Call,498158,Closed Won,2026-09-15,
+Opp 4392,Karnik PLC,Trade Show,131588,Closed Lost,2026-10-09,Product Fit
+Opp 9466,Kumar LLC,Website,747640,Closed Lost,2026-10-06,Product Fit
+Opp 6334,Bhandari Group,Cold Call,286856,Closed Lost,2026-08-29,Timing
+Opp 7529,Narang LLC,Website,838193,Closed Won,2026-06-18,
+Opp 8322,"Kala, Mammen and Singh",Webinar,117077,Closed Lost,2026-09-27,Timing
+Opp 9288,Kale and Sons,Webinar,791821,Closed Lost,2026-08-04,Price
+Opp 6649,"Kale, Prakash and Ahluwalia",Webinar,332956,Closed Lost,2026-06-25,No Response
+Opp 9088,Narasimhan-Muni,Website,413627,Closed Lost,2026-09-01,No Response
+Opp 4406,Zachariah-Ben,Referral,797868,Closed Won,2026-11-27,
+Opp 3165,Thaker PLC,Referral,216494,Closed Won,2026-08-15,
+Opp 6233,Murty Ltd,Referral,321950,Closed Lost,2026-11-23,Timing
+Opp 5170,Bose-Lata,Website,835100,Closed Lost,2026-07-30,Competitor
+Opp 8367,"Din, Kohli and Bhasin",Trade Show,493256,Closed Lost,2026-09-04,Timing
+Opp 8075,Bhagat Group,Referral,707966,Closed Won,2026-08-24,
+Opp 5145,Ganguly and Sons,Cold Call,147738,Closed Won,2026-11-27,
+Opp 9640,Chada and Sons,Referral,245937,Closed Lost,2026-11-14,Competitor
+Opp 9746,Ganesh-Naidu,Website,760860,Closed Lost,2026-07-19,Timing
+Opp 2710,Kapur Group,Cold Call,552955,Closed Lost,2026-06-13,Timing
+Opp 1343,Sule Group,Webinar,529757,Closed Lost,2026-07-17,Competitor
+Opp 8938,"Agrawal, Joshi and Soni",Webinar,285428,Closed Lost,2026-11-02,Price
+Opp 9821,"Goel, Kar and Thaman",Referral,462668,Closed Lost,2026-10-29,Price
+Opp 5276,Dhillon Inc,Cold Call,846241,Closed Lost,2026-08-17,Product Fit
+Opp 1183,Krishna-Bahri,Webinar,757287,Closed Lost,2026-09-09,Product Fit
+Opp 3973,"Sant, Saraf and Raj",Trade Show,855973,Closed Lost,2026-09-18,No Response
+Opp 0499,"Acharya, Dube and Sankaran",Referral,596802,Closed Lost,2026-10-26,No Response
+Opp 8817,"Taneja, Padmanabhan and Keer",Referral,55582,Closed Lost,2026-06-09,Product Fit
+Opp 8723,"Shan, Walia and Sampath",Trade Show,194935,Closed Lost,2026-10-14,Competitor
+Opp 5844,Sachdev and Sons,Webinar,783232,Closed Lost,2026-09-08,Competitor
+Opp 7077,Parekh-Pingle,Website,106700,Closed Lost,2026-12-01,Competitor
+Opp 2140,Chand Inc,Referral,887255,Closed Lost,2026-09-14,Timing
+Opp 4979,"Kamdar, Mammen and Shenoy",Website,196648,Closed Lost,2026-07-19,Product Fit
+Opp 4888,Batra PLC,Referral,319789,Closed Lost,2026-10-22,Timing
+Opp 5372,Rajan PLC,Webinar,719900,Closed Lost,2026-08-04,Timing
+Opp 4295,Vaidya-Dass,Cold Call,782497,Closed Lost,2026-07-10,No Response
+Opp 5129,More LLC,Referral,610563,Closed Lost,2026-06-22,Price
+Opp 8744,Narasimhan-Naik,Website,596174,Closed Lost,2026-12-04,Timing
+Opp 3687,"Tiwari, Choudhary and Choudhry",Cold Call,858746,Closed Lost,2026-08-18,No Response
+Opp 7263,Varkey PLC,Webinar,156900,Closed Lost,2026-10-04,Competitor
+Opp 4985,"Tiwari, Bir and Behl",Referral,465912,Closed Won,2026-09-14,
+Opp 1339,"Goel, Kar and Thaman",Trade Show,679006,Closed Won,2026-07-23,
+Opp 9796,Tank-Rajan,Referral,240580,Closed Won,2026-08-03,
+Opp 3589,"Tiwari, Choudhary and Choudhry",Referral,645807,Closed Lost,2026-07-03,Price
+Opp 7868,"Bora, Gour and Taneja",Referral,58328,Closed Lost,2026-10-26,Competitor
+Opp 9954,Tailor-Gade,Cold Call,724206,Closed Lost,2026-09-17,Product Fit
+Opp 8208,Trivedi-Sankar,Cold Call,457081,Closed Lost,2026-07-05,Timing
+Opp 8355,"Kunda, Hari and Hans",Website,897613,Closed Lost,2026-09-12,Price
+Opp 4973,Goda-Singhal,Cold Call,154271,Closed Lost,2026-06-24,No Response
+Opp 9396,Mall-Ram,Cold Call,780532,Closed Lost,2026-08-14,Timing
+Opp 5440,"Dani, Buch and Kadakia",Website,551515,Closed Lost,2026-11-02,Competitor
+Opp 6136,Talwar-Tandon,Website,501839,Closed Lost,2026-12-02,Competitor
+Opp 8280,"Sant, Bera and Naidu",Website,757668,Closed Won,2026-09-22,
+Opp 7795,Kumar LLC,Referral,117755,Closed Lost,2026-10-16,Timing
+Opp 8244,Oommen Ltd,Referral,610453,Closed Lost,2026-10-08,Timing
+Opp 3313,"Acharya, Dube and Sankaran",Cold Call,735684,Closed Lost,2026-08-10,Product Fit
+Opp 9091,"Joshi, Walla and Loke",Website,138720,Closed Lost,2026-10-03,Price
+Opp 2045,Zachariah-Ben,Referral,704974,Closed Lost,2026-10-07,No Response
+Opp 8899,Modi-Balay,Webinar,647828,Closed Won,2026-09-22,
+Opp 3208,Bir-Chaudry,Website,136651,Closed Won,2026-07-02,
+Opp 3710,Kala PLC,Referral,211177,Closed Won,2026-06-17,
+Opp 9355,"Zacharia, Sule and Ganesan",Website,710460,Closed Lost,2026-07-30,Price
+Opp 9827,"Iyer, Khosla and Chhabra",Referral,209804,Closed Won,2026-07-09,
+Opp 7334,"Bhagat, Palla and Bora",Webinar,376592,Closed Lost,2026-10-14,Competitor
+Opp 2327,Nair-Gandhi,Website,847861,Closed Lost,2026-06-23,Timing
+Opp 7349,Nath Inc,Trade Show,354154,Closed Lost,2026-06-27,No Response
+Opp 5112,Swamy Inc,Webinar,220249,Closed Lost,2026-09-23,Competitor
+Opp 8931,"Kala, Rao and Srinivas",Referral,623713,Closed Lost,2026-11-26,Price
+Opp 4250,"Minhas, Kuruvilla and Agate",Website,203437,Closed Lost,2026-07-23,Competitor
+Opp 9267,"Sur, Sachar and Butala",Referral,460103,Closed Won,2026-06-23,
+Opp 2548,Ramanathan-Yogi,Cold Call,106704,Closed Lost,2026-10-18,Competitor
+Opp 9847,Biswas LLC,Referral,810541,Closed Lost,2026-10-13,Product Fit
+Opp 5065,"Acharya, Dube and Sankaran",Trade Show,664549,Closed Lost,2026-08-09,No Response
+Opp 2007,"Wadhwa, Pant and Wagle",Webinar,710140,Closed Lost,2026-10-27,Product Fit
+Opp 5447,"Bhagat, Palla and Bora",Webinar,723693,Closed Won,2026-08-16,
+Opp 2686,Sanghvi Group,Website,847953,Closed Lost,2026-07-02,Competitor
+Opp 1220,Thaker-Kakar,Referral,364267,Closed Won,2026-08-13,
+Opp 3659,Ramanathan-Yogi,Cold Call,52342,Closed Lost,2026-06-23,Product Fit
+Opp 6851,Suri PLC,Referral,671418,Closed Won,2026-10-06,
+Opp 4824,Bala-Balay,Website,573502,Closed Lost,2026-08-14,No Response
+Opp 0853,Joshi-Shanker,Website,220666,Closed Won,2026-08-02,
+Opp 4942,"Raju, Bhatia and Parikh",Webinar,471598,Closed Won,2026-08-02,
+Opp 6317,Kohli PLC,Webinar,285861,Closed Lost,2026-06-27,Price
+Opp 7103,Chowdhury-Kant,Webinar,110289,Closed Lost,2026-08-22,No Response
+Opp 4441,Rattan Inc,Trade Show,355221,Closed Won,2026-06-23,
+Opp 2016,Walia Group,Webinar,686667,Closed Lost,2026-06-19,Competitor
+Opp 1228,"Narayanan, Khare and Subramaniam",Referral,647179,Closed Lost,2026-07-02,Timing
+Opp 6114,"Dua, Sunder and Contractor",Referral,189794,Closed Won,2026-07-15,
+Opp 9504,"Dani, Buch and Kadakia",Trade Show,552790,Closed Lost,2026-08-06,No Response
+Opp 0551,Misra PLC,Webinar,219695,Closed Lost,2026-11-05,Competitor
+Opp 1429,Joshi-Shanker,Website,628333,Closed Lost,2026-06-10,No Response
+Opp 3220,"Ray, Venkataraman and Chauhan",Website,130808,Closed Won,2026-08-28,
+Opp 3588,Tank-Rajan,Trade Show,229041,Closed Won,2026-08-14,
+Opp 7680,Thaker PLC,Webinar,740318,Closed Won,2026-10-29,
+Opp 3660,Hans Group,Referral,251512,Closed Lost,2026-07-06,Competitor
+Opp 5959,Lal LLC,Trade Show,394867,Closed Lost,2026-07-27,Product Fit
+Opp 8298,"Bava, Solanki and Kar",Website,469492,Closed Lost,2026-09-25,Timing
+Opp 9290,Vaidya-Dass,Referral,767307,Closed Lost,2026-08-26,Product Fit
+Opp 6499,"Shere, Devi and Randhawa",Cold Call,470320,Closed Lost,2026-11-09,Product Fit
+Opp 6462,"Narayanan, Khare and Subramaniam",Webinar,362843,Closed Lost,2026-11-12,No Response
+Opp 8233,Bir-Chaudry,Trade Show,650665,Closed Lost,2026-09-26,No Response
+Opp 5918,Modi-Balay,Website,72613,Closed Lost,2026-11-05,Product Fit
+Opp 1691,"Kapoor, Patla and Suri",Cold Call,744940,Closed Lost,2026-10-27,Product Fit
+Opp 3936,"Borde, Gaba and Wagle",Webinar,254189,Closed Lost,2026-11-06,No Response
+Opp 3062,Setty Inc,Website,781952,Closed Lost,2026-07-24,Competitor
+Opp 8142,"Borde, Gaba and Wagle",Webinar,778252,Closed Lost,2026-06-10,Competitor
+Opp 5881,Morar-Yohannan,Website,612484,Closed Lost,2026-07-14,No Response
+Opp 1799,Mangal Inc,Trade Show,373851,Closed Lost,2026-11-12,Competitor
+Opp 6008,"Tara, Varty and Mittal",Website,543578,Closed Lost,2026-10-15,Timing
+Opp 2555,"Patel, Barad and Gopal",Referral,880892,Closed Lost,2026-11-23,Price
+Opp 0567,Chada and Sons,Trade Show,485457,Closed Lost,2026-09-25,Competitor

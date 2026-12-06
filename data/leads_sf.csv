@@ -1,0 +1,801 @@
+FirstName,LastName,Company,Email,LeadSource,Industry__c,Region__c,Budget__c,Engagement_Score__c,Last_Activity_Date__c
+Ekani,Mukhopadhyay,"Narasimhan, Manda and Wali",ojasvi34@example.org,Webinar,Retail,West,379839,12,2026-12-04
+Yashodhara,Palan,Kamdar-Devi,ekapad99@example.com,Webinar,Retail,North,601499,14,2026-11-22
+Dakshesh,Dewan,"Sankaran, Butala and Sampath",kala77@example.com,Website,Finance,West,999619,20,2026-11-16
+Kevin,Parikh,Viswanathan and Sons,tbasak@example.net,Webinar,Healthcare,South,351244,2,2026-11-25
+Tanvi,Dixit,Bhat PLC,psaraf@example.com,Referral,Retail,South,452219,6,2026-12-02
+Aarna,Taneja,Deep Group,harsh63@example.org,Cold Call,Retail,East,387960,7,2026-11-22
+Abhiram,Wali,Sathe Inc,sabharwalanika@example.org,Trade Show,Education,North,916028,2,2026-11-25
+Jeremiah,Sharaf,"Lad, Amble and Puri",vratti@example.net,Trade Show,Education,South,500664,4,2026-11-10
+Jagdish,Sandhu,"Sarma, Oza and Bora",maanastella@example.org,Website,IT,South,549704,10,2026-11-23
+Meghana,Butala,"Seshadri, Pandey and Vohra",srinivassamuel@example.net,Webinar,IT,West,192291,14,2026-11-16
+Yamini,Kibe,Hayre LLC,anirudh69@example.net,Trade Show,Healthcare,West,818804,6,2026-11-08
+Vinaya,Gour,Nath-Sharma,rnadig@example.org,Trade Show,Healthcare,East,524379,14,2026-12-04
+Andrew,Dutt,Natt-Reddy,ngaba@example.com,Webinar,Healthcare,South,334913,10,2026-11-25
+Logan,Goda,Chandran-Singh,adweta52@example.com,Website,Healthcare,South,946677,16,2026-11-16
+Upkaar,Narasimhan,Chhabra-Rama,uprabhu@example.net,Cold Call,Education,South,495807,3,2026-11-07
+Peter,Magar,"Chaudhary, Doshi and Mody",yastideo@example.org,Referral,IT,West,103015,11,2026-11-13
+Yashvi,Doctor,"Hari, Oommen and Bhatti",zansi07@example.com,Webinar,IT,North,706596,14,2026-11-13
+Shravya,Gupta,"Borde, Gera and Dada",sneha52@example.com,Trade Show,,West,767956,15,2026-11-19
+Yutika,Chhabra,Ramesh PLC,onkarde@example.net,Cold Call,Healthcare,East,450944,0,2026-12-03
+Girish,Srinivas,Sahni LLC,udarsh59@example.com,Website,Education,South,509969,7,2026-12-03
+Girindra,Sagar,Badal-Bhandari,qdada@example.net,Website,Education,North,63595,8,2026-11-30
+Utkarsh,Chaudhary,"Prashad, Om and Chandran",sakshamchakrabarti@example.net,Webinar,Education,East,486440,15,2026-11-25
+Chameli,Malhotra,Mann PLC,rudradara@example.org,Website,Education,North,324258,20,2026-11-20
+Baljiwan,Chanda,Venkataraman-Goel,bhatnagarvedhika@example.org,Website,Finance,North,831975,15,2026-11-16
+Matthew,Dua,"Ray, Chandran and Chandran",arinkannan@example.org,Cold Call,Healthcare,North,767318,18,2026-11-27
+Tripti,Kar,"Parsa, Sehgal and Sankaran",nachiket59@example.net,Referral,Healthcare,West,409513,9,2026-12-05
+Dipta,Krishna,Sachdev Inc,saibarad@example.net,Website,IT,West,934756,3,2026-11-08
+Warjas,Loyal,Wable-Kar,chatterjeefaras@example.com,Website,Education,North,771411,2,2026-11-15
+Reva,Ranganathan,"Khalsa, Bala and Hora",ibahl@example.org,Trade Show,IT,North,875013,10,2026-11-07
+Rachit,Raval,"Pandit, Pathak and Cheema",anjalisidhu@example.org,Website,Education,North,350748,15,2026-11-25
+Zilmil,Mody,Karpe Ltd,ubika25@example.net,Cold Call,IT,South,199044,18,2026-12-04
+Kabir,Bhatia,"Sachdev, Vasa and Vohra",avni00@example.net,Website,Education,West,484098,5,2026-11-30
+Krishna,Kakar,Pandey Ltd,ektaamble@example.net,Referral,Education,East,388270,13,2026-11-18
+Guneet,Raman,Bhattacharyya Ltd,swaminathanjalsa@example.net,Referral,Healthcare,East,406871,8,2026-11-17
+Vasatika,Sandal,"Memon, Dara and Iyer",dalajalad@example.net,Website,Education,East,67975,16,2026-11-12
+Kamya,Murty,"Hans, Mistry and Agrawal",haritaratti@example.com,Referral,Retail,West,951736,6,2026-11-08
+Jyoti,Borde,Wadhwa-Shan,guptazayan@example.org,Referral,,West,334263,1,2026-12-05
+Pushti,Prabhakar,Edwin and Sons,nmane@example.net,Trade Show,Healthcare,South,207538,5,2026-11-25
+Hritik,Parmer,Zachariah PLC,onanda@example.com,Cold Call,Retail,West,418292,17,2026-11-22
+Luke,Tailor,"Ramakrishnan, Chauhan and Ganguly",bhavyamall@example.net,Trade Show,IT,East,570566,2,2026-11-14
+Ranveer,Nagarajan,Batta and Sons,jackson08@example.net,Cold Call,Healthcare,North,128686,20,2026-11-17
+Vamakshi,Bhargava,"Pant, Misra and Gandhi",kevinsani@example.net,Cold Call,,East,183534,5,2026-11-11
+Yashasvi,Kara,Aurora-Bhandari,tpathak@example.org,Referral,Retail,North,831886,2,2026-11-13
+Girik,Sodhi,Dara-Iyer,paubaghyawati@example.com,Webinar,IT,North,109645,19,2026-11-21
+Darpan,Trivedi,Ahuja-Rai,tsahni@example.org,Referral,Education,West,881145,10,2026-11-26
+Riya,Hegde,Venkatesh-Khosla,ranveer65@example.com,Website,Healthcare,North,439906,20,2026-11-28
+Jackson,Chand,"Gandhi, Iyer and Raju",hemanichandra@example.net,Trade Show,Retail,South,304963,4,2026-11-25
+Zehaan,Dar,Panchal-Dhawan,sachdevatamanna@example.net,Website,IT,West,812182,16,2026-11-26
+Zashil,Naidu,Kapoor Inc,qkeer@example.net,Website,Retail,West,67215,1,2026-11-07
+Ethan,Srinivas,"Warrior, Dave and Natt",magarhritik@example.com,Website,IT,South,437477,9,2026-11-06
+Tanish,Karnik,"Bhasin, Bajaj and Yogi",girik98@example.net,Referral,Education,East,97694,5,2026-11-09
+Qabil,Rajagopalan,Bahl-Sastry,hemal61@example.org,Website,Education,West,340607,1,2026-11-20
+Damini,Kata,Arya-Garg,edwinnimrat@example.com,Website,Education,East,786201,3,2026-11-15
+Ekaja,Master,"Kannan, Kata and Deep",aishani74@example.org,Webinar,Finance,South,70896,16,2026-11-26
+Jatin,Suresh,Gokhale and Sons,bhandaridominic@example.com,Cold Call,Healthcare,North,961115,2,2026-12-03
+Sathvik,Tak,Ramaswamy-Thakkar,harirajeshri@example.org,Referral,Retail,East,685829,19,2026-11-22
+Chaman,Nanda,"Sahota, Sawhney and Kari",nakshmuni@example.net,Cold Call,Healthcare,East,515504,2,2026-11-23
+Darsh,Wagle,"Patla, Ramaswamy and Doshi",dsodhi@example.com,Cold Call,Finance,South,741890,18,2026-11-06
+Wakeeta,Bansal,Ravi and Sons,kkannan@example.com,Webinar,IT,South,52303,10,2026-11-27
+Daksh,Joshi,Chad LLC,zlad@example.org,Referral,IT,East,910607,3,2026-11-16
+Yachana,Kumer,Dayal LLC,odika59@example.org,Trade Show,IT,South,117853,11,2026-12-05
+Upadhriti,Patil,Sen and Sons,falangopal@example.com,Referral,Finance,South,974231,13,2026-11-14
+Banjeet,Wali,Mand PLC,doshiekani@example.org,Webinar,Finance,West,690967,2,2026-11-12
+Anthony,Sankaran,Rout and Sons,raghavanatharv@example.org,Website,Healthcare,East,297678,16,2026-11-16
+Gaurang,Dass,Mani PLC,kaihans@example.org,Trade Show,Healthcare,South,260647,6,2026-11-12
+Bhanumati,Rastogi,"Desai, Dar and Dhar",niharikamall@example.net,Cold Call,Education,West,237401,11,2026-11-06
+Siya,Ghosh,Desai-Gill,kurianmahika@example.org,Website,Finance,North,262559,4,2026-11-28
+Hredhaan,Konda,Soman Group,brama@example.net,Website,Education,East,503939,17,2026-11-10
+Oeshi,Shan,Sane LLC,kaledominic@example.net,Trade Show,IT,North,489589,18,2026-11-30
+Faqid,Yohannan,"Comar, Naidu and Raman",maanav20@example.com,Webinar,,South,466332,3,2026-12-02
+Ganga,Palla,"Sagar, Mannan and Goyal",baghyawatimitra@example.org,Website,Finance,East,858634,9,2026-11-24
+Harinakshi,Tata,Murty-Malhotra,cupadhyay@example.com,Website,Education,North,988256,16,2026-11-10
+Wishi,Naidu,Nagy-Manne,zilmilvyas@example.org,Webinar,Healthcare,West,743805,3,2026-11-29
+Arin,Behl,"Sankaran, Dutt and Hegde",okanda@example.net,Webinar,Finance,West,454630,3,2026-11-15
+Veda,Naik,Bhardwaj-Sarma,vaishnavidora@example.org,Website,IT,South,674473,4,2026-12-01
+Advika,Kuruvilla,"Bandi, Mander and Sarna",nihal21@example.net,Website,Healthcare,South,399247,5,2026-12-04
+Maanas,Raghavan,Goswami-Dixit,iradhakrishnan@example.com,Cold Call,Finance,South,904815,12,2026-12-02
+Yug,Mani,"Dhar, Walla and Bahri",maharajpooja@example.org,Referral,Retail,South,975419,14,2026-11-17
+Sara,Kashyap,Mandal-Ranganathan,sudiksha47@example.com,Cold Call,Retail,South,136686,18,2026-11-23
+Gayathri,Kalla,Subramaniam LLC,parmerhredhaan@example.org,Trade Show,Finance,West,426224,1,2026-11-12
+Lohit,Ramakrishnan,Ramesh LLC,echowdhury@example.com,Cold Call,Education,West,310330,5,2026-11-15
+Sanya,Gour,"Kala, Venkatesh and Seshadri",dakshasabharwal@example.com,Cold Call,Education,East,66645,4,2026-11-22
+Janani,Rai,Pandit-Andra,udant73@example.org,Cold Call,Retail,South,284665,4,2026-11-20
+Tarak,Batra,"Mody, Chad and Verma",aryan72@example.net,Webinar,Healthcare,North,929940,20,2026-11-18
+Oliver,Tripathi,Subramaniam Group,baljiwan60@example.com,Referral,Education,West,472866,7,2026-11-15
+Aishani,Kalita,Shan Inc,cherianfiyaz@example.com,Trade Show,Healthcare,West,842313,4,2026-12-05
+Tanish,Upadhyay,"Date, Sandal and Kale",tristan44@example.org,Referral,Retail,West,626429,16,2026-11-27
+Vritti,Borde,Lal-Sarma,draju@example.org,Cold Call,IT,South,880956,5,2026-11-28
+Omya,Khanna,Kurian-Dar,tmannan@example.com,Cold Call,Retail,West,329570,0,2026-11-14
+Champak,Srinivas,"Devi, Deo and Hari",indirawadhwa@example.net,Cold Call,IT,East,269162,17,2026-12-04
+Onveer,Dewan,"Date, Singh and Bali",rmodi@example.org,Trade Show,,South,561540,7,2026-11-19
+Yagnesh,Wali,Joshi and Sons,simonpalla@example.com,Cold Call,Retail,North,891814,15,2026-11-08
+Kala,Chand,Ram and Sons,yashodhara10@example.org,Website,Finance,South,408332,15,2026-11-29
+Joshua,Doctor,"Dayal, Chandran and Agate",wyattnair@example.net,Referral,Retail,South,201286,3,2026-12-03
+Vidhi,Dani,"Seth, Manda and Nanda",omaja01@example.net,Webinar,Education,West,603829,11,2026-11-28
+Karan,Venkatesh,"Issac, Tella and Prashad",charandutta@example.com,Website,Healthcare,South,500770,18,2026-11-08
+Pallavi,Amble,Munshi Inc,thomas96@example.net,Cold Call,Retail,East,606011,1,2026-11-13
+George,Khurana,Pillay Inc,tnadkarni@example.net,Webinar,Finance,West,407900,9,2026-12-04
+Mason,Bahl,Viswanathan-Parmar,okhatri@example.org,Website,Education,West,705788,14,2026-11-26
+Sara,Dass,Sarkar Ltd,garaamruta@example.org,Referral,Healthcare,South,406324,17,2026-12-02
+Anya,Datta,"Loyal, Shanker and Som",jbhasin@example.net,Trade Show,Finance,East,121108,17,2026-11-25
+Pooja,Sharma,"Badami, Prakash and Shankar",nishakata@example.org,Website,Finance,East,183096,8,2026-11-12
+Ekapad,Rau,"Soman, Kari and Balasubramanian",kashyapekbal@example.org,Webinar,Retail,South,297507,3,2026-11-16
+Dhriti,Kata,Dalal Inc,sarmakrish@example.com,Cold Call,IT,West,240425,6,2026-11-28
+Hiral,Arya,Anne-Raval,pantlakshit@example.net,Cold Call,Healthcare,East,727424,5,2026-12-02
+Maanas,Kulkarni,Sem-Patla,wallaindrajit@example.com,Trade Show,Healthcare,South,736393,14,2026-11-08
+Harrison,Bala,"Bhakta, Dhar and Khurana",mshenoy@example.org,Webinar,Finance,West,820881,1,2026-11-14
+Priya,Mander,"Sane, Baria and Bhat",vedachacko@example.com,Cold Call,IT,East,134120,4,2026-11-07
+Lucky,Batta,"Bora, Sama and Rao",yastibhatnagar@example.org,Webinar,Healthcare,North,538533,3,2026-11-08
+Jatin,Wason,Dubey-Rajagopal,caleb51@example.com,Cold Call,Healthcare,North,525159,10,2026-12-03
+Ubika,Ramesh,"Rajan, Chakraborty and Gill",mpal@example.net,Webinar,Retail,East,633635,8,2026-11-10
+Charles,Choudhury,Gandhi-Dhar,aringanesan@example.net,Webinar,Retail,North,332967,13,2026-11-22
+Yug,Sood,"Radhakrishnan, Bera and Bala",apanchal@example.net,Website,Education,North,192175,13,2026-12-03
+Dhruv,Pant,Goda-Suri,krishnabala@example.com,Trade Show,Education,South,116175,6,2026-11-25
+Aarnav,Dugal,Korpal-Ray,logan49@example.org,Trade Show,IT,South,484753,10,2026-11-11
+Rachita,Yogi,Taneja Inc,ayaansoman@example.org,Webinar,Retail,South,777712,9,2026-12-03
+Mason,Amble,"Srinivasan, Lad and Kumer",ddass@example.net,Cold Call,Retail,North,721652,17,2026-12-03
+Maanav,Bumb,Tella-Khatri,nimrat88@example.net,Cold Call,,North,402909,9,2026-11-27
+Dalaja,Karan,Tank-Kale,manthanhayre@example.net,Trade Show,Healthcare,South,609835,19,2026-11-27
+Ikbal,Goswami,"Parsa, Peri and Anand",chanchalmital@example.net,Website,IT,East,411675,11,2026-11-16
+Reva,Saha,Gulati-Som,vanyasunder@example.org,Referral,Finance,West,681792,16,2026-11-14
+Jason,Ramaswamy,Virk and Sons,indalibanik@example.org,Webinar,Healthcare,West,737836,8,2026-11-06
+Jagat,Vora,"Devi, Bose and Datta",palgaurika@example.org,Cold Call,Healthcare,North,884328,17,2026-11-24
+Girish,Naik,"Manne, Wali and Banerjee",janujabalan@example.org,Webinar,Retail,East,709104,16,2026-11-17
+William,Mohanty,Srivastava-Mann,ijayaloke@example.net,Referral,IT,East,54000,13,2026-11-16
+Ekalinga,Oza,Dass PLC,hemal67@example.net,Webinar,Retail,East,669014,3,2026-11-25
+Janani,Cherian,"Lall, Basu and Puri",gbhatt@example.com,Website,IT,South,613356,12,2026-11-15
+Chandani,Bhavsar,Kota-Sood,dvarty@example.org,Cold Call,Education,West,153996,3,2026-11-08
+Krishna,Varghese,Kade-Bhatnagar,esawhney@example.org,Trade Show,IT,North,919032,17,2026-11-11
+Ganga,Kari,"Kari, Ratti and Barman",zsura@example.com,Cold Call,IT,North,541658,4,2026-11-07
+Qushi,Om,"Boase, Gaba and Ramakrishnan",oliver24@example.net,Referral,Retail,East,489422,6,2026-11-25
+Rayaan,Patla,Raj-Dayal,dhillonjanaki@example.org,Website,Healthcare,South,868656,2,2026-11-11
+Gavin,Keer,Raja-Ranganathan,ekbal98@example.com,Webinar,Finance,East,888373,11,2026-11-12
+Yashasvi,Bhardwaj,"Brahmbhatt, Edwin and Baria",dhritiatwal@example.com,Trade Show,Retail,West,917442,15,2026-11-24
+Rajeshri,Talwar,Oza-Lad,rudrakumar@example.com,Referral,Education,West,294907,13,2026-11-09
+Nandini,Padmanabhan,"De, Mohanty and Bedi",keerreva@example.org,Website,Retail,West,963203,17,2026-12-03
+Luke,Gaba,Varghese and Sons,kiaanjaggi@example.org,Trade Show,Finance,North,628388,8,2026-11-14
+Ekapad,Deep,Som-Iyengar,vyanjana71@example.com,Trade Show,Retail,West,269927,11,2026-12-04
+Patrick,Bandi,Dhawan-Sami,hegdeqadim@example.net,Cold Call,Education,South,933353,11,2026-11-12
+Banjeet,Mannan,Modi Ltd,lhora@example.net,Cold Call,Retail,South,886507,12,2026-11-10
+Osha,Varghese,Bora Inc,ztara@example.org,Referral,Healthcare,East,825501,19,2026-12-05
+Harinakshi,Chawla,Karan Ltd,gauripradhan@example.com,Trade Show,Retail,West,971777,9,2026-12-01
+Champak,Gara,"Barman, Banik and Sarkar",nitesh47@example.org,Cold Call,Healthcare,East,655711,11,2026-11-07
+Zinal,Lala,Doshi Ltd,gerajack@example.com,Referral,Retail,West,297582,11,2026-11-16
+Devansh,Gala,"Gola, Bhandari and Shankar",pradhandakshesh@example.net,Website,Education,West,860143,6,2026-11-15
+Urmi,Sathe,"Vyas, Singh and Char",kapoorbrijesh@example.com,Webinar,Healthcare,East,972529,13,2026-12-01
+Vedhika,Anand,Grewal and Sons,hchaudhary@example.org,Referral,Finance,North,558623,16,2026-11-29
+Jagdish,Vohra,"Karnik, Chokshi and Rau",lilabakshi@example.org,Webinar,Retail,East,497798,19,2026-11-25
+Reva,Iyer,"Dixit, Dani and Datta",rastogiomkaar@example.org,Website,Finance,South,946531,17,2026-12-02
+Vihaan,Naik,Ramachandran-Kalla,krishna81@example.net,Trade Show,Education,East,685022,18,2026-11-06
+Eta,Patla,"Dixit, Lanka and Balakrishnan",gardelakshit@example.org,Trade Show,Finance,South,868213,9,2026-11-20
+Edhitha,Pathak,"Halder, Sane and Boase",harsh47@example.org,Trade Show,Healthcare,West,878278,18,2026-11-18
+Xiti,Hayer,Oommen Inc,akshaymaster@example.net,Webinar,Retail,East,666366,6,2026-11-25
+Oeshi,Viswanathan,Pant-Soman,kalpitchakraborty@example.com,Website,Retail,North,735572,9,2026-11-22
+Theodore,Pandey,Soman-Parsa,bishakhasankaran@example.com,Referral,Retail,North,606127,1,2026-11-26
+Dalbir,Zachariah,Dalal-Dalal,chanchalsastry@example.com,Website,Finance,North,795702,7,2026-12-04
+Bina,Sengupta,Ramaswamy and Sons,xsagar@example.net,Website,Retail,West,614365,17,2026-11-25
+Lavanya,Warrior,Khanna-Shanker,sghosh@example.com,Referral,IT,South,315641,9,2026-11-16
+Maya,Wable,"Yogi, Nagarajan and Rastogi",naikyashodhara@example.org,Referral,Finance,North,668337,16,2026-12-02
+Aadhya,Reddy,Vala-Venkatesh,zarnadeshmukh@example.net,Cold Call,Healthcare,West,620968,15,2026-11-23
+Nilima,Deep,Pathak-Mani,advikbassi@example.org,Trade Show,Finance,West,523489,7,2026-11-09
+Samar,Chacko,"Zachariah, Bobal and Chad",bpatla@example.com,Webinar,Finance,South,574203,2,2026-11-29
+Viraj,Raja,Soman-Agrawal,turvidin@example.com,Webinar,Finance,West,982988,2,2026-11-12
+Xavier,Mukherjee,"Jayaraman, Pillai and Bali",chaudhariabdul@example.net,Website,,North,395429,1,2026-11-14
+Jacob,Barman,Murty Inc,qushilad@example.net,Cold Call,IT,South,801742,18,2026-11-17
+Meghana,Dugar,Raj-Brahmbhatt,hitesh85@example.com,Trade Show,Education,South,304235,1,2026-12-02
+Mason,Chadha,"Sandhu, Sachar and Dube",aarnagoel@example.com,Cold Call,,North,997778,10,2026-11-06
+Vrishti,Yohannan,Wason-Varghese,biswastarak@example.com,Referral,Healthcare,West,376711,15,2026-11-08
+Wakeeta,Karpe,"Zacharia, Iyer and Pingle",ujaggi@example.net,Cold Call,Healthcare,North,53717,10,2026-12-04
+Avni,Vasa,Ghosh-Bora,widisha53@example.net,Webinar,Education,East,303063,9,2026-11-22
+Aarnav,Kashyap,Vasa-Basu,bordeneelima@example.org,Cold Call,Education,North,879130,11,2026-11-15
+Jacob,Rana,Lata Inc,epall@example.com,Trade Show,Healthcare,North,346578,9,2026-11-14
+Hitesh,Rajagopalan,Kumar-Ahluwalia,ykadakia@example.com,Trade Show,Finance,East,64760,10,2026-11-07
+Yashoda,Sachdev,Khanna-Vig,edhitha64@example.org,Website,Finance,West,982945,19,2026-11-21
+Mitesh,Sinha,"Thaman, Bhakta and Kanda",ekalingahegde@example.net,Trade Show,Retail,West,634357,16,2026-11-23
+Neha,Bhatia,Gopal Inc,echoudhary@example.org,Website,Healthcare,South,505786,8,2026-11-07
+Qasim,Amble,"Kumer, Dua and Dutta",agastya49@example.com,Trade Show,Healthcare,North,401291,0,2026-11-20
+Praneel,Tara,"Oommen, Bedi and Ghose",rishi57@example.net,Trade Show,Retail,East,796348,12,2026-12-01
+Teerth,Sami,"Oak, Naidu and Singhal",baghyawatimanda@example.org,Trade Show,IT,East,752559,3,2026-11-17
+Aradhana,Devi,Pandey LLC,luthralucky@example.net,Trade Show,IT,East,862609,8,2026-11-06
+Tanvi,Morar,"Purohit, Ahluwalia and Singhal",gautamisodhi@example.com,Referral,Healthcare,North,72977,4,2026-12-03
+Jeremiah,Dass,Aggarwal-Goel,wahab31@example.net,Trade Show,Education,South,912813,11,2026-11-27
+Jack,Nadkarni,"Soni, Raghavan and Tara",darshbatra@example.org,Cold Call,,South,985566,17,2026-11-13
+Tejas,Basu,Magar-Anne,aadikade@example.net,Referral,Healthcare,East,684210,6,2026-11-12
+Vidhi,Anne,Golla Ltd,upadhriti80@example.net,Referral,Healthcare,West,764703,14,2026-11-20
+Yashodhara,Saran,"Gour, Majumdar and Kulkarni",hrao@example.org,Website,Retail,West,464306,0,2026-11-21
+Pratyush,Tripathi,Bawa Ltd,reva56@example.org,Cold Call,Education,North,635941,14,2026-12-05
+Pranav,Bera,Mall-Verma,osood@example.org,Website,Retail,West,368083,14,2026-11-08
+Vasana,Nayar,"Tella, Ghose and Bhagat",kiaan88@example.net,Referral,Healthcare,North,59717,9,2026-11-27
+Arya,Peri,"Pandya, Arya and Mutti",singhaldiya@example.org,Website,Education,West,529995,15,2026-11-16
+Mohammed,Thaker,Muni and Sons,waidasrinivas@example.net,Trade Show,IT,West,676822,1,2026-11-26
+Harish,Subramanian,Sur-Pradhan,vaishnavi55@example.org,Website,Retail,West,71817,5,2026-11-25
+Jagrati,Saran,"Sinha, Seth and Wagle",chaudharisarthak@example.org,Webinar,Education,East,692818,1,2026-12-03
+Aishani,Goyal,Patil PLC,msachdev@example.net,Website,Finance,South,834170,12,2026-12-02
+Ubika,Keer,"Sunder, Kaul and Majumdar",narayanyash@example.com,Webinar,Education,South,999928,11,2026-11-23
+Ekapad,Prabhakar,"Pal, Reddy and Srivastava",harshiliyengar@example.net,Referral,Retail,South,287949,6,2026-11-12
+Jhalak,Kakar,"Babu, Mander and Modi",gokhaleazaan@example.com,Trade Show,Education,North,315617,15,2026-11-20
+Rachit,Deol,Sidhu LLC,davidkala@example.org,Website,Education,West,843202,18,2026-11-19
+Nisha,Tandon,Uppal Ltd,aarav52@example.com,Webinar,IT,West,329378,4,2026-11-25
+Rudra,Chaudry,Chanda and Sons,nakul42@example.net,Trade Show,Healthcare,North,669371,12,2026-12-02
+Jeet,Dewan,Kashyap-Rout,tripathianamika@example.org,Trade Show,IT,East,539554,1,2026-11-12
+Wazir,Ahluwalia,Bala and Sons,fredericksodhi@example.net,Webinar,Finance,South,298235,15,2026-11-30
+Eshana,Kashyap,"Krishnamurthy, Dutt and Chopra",yug24@example.com,Webinar,Finance,West,422039,5,2026-12-03
+Yadavi,Chokshi,"Karpe, Parikh and Walia",rushilbarad@example.com,Referral,IT,East,941597,19,2026-12-01
+Saksham,Sarkar,"Anand, Minhas and Mody",karanikshita@example.com,Trade Show,Education,East,841937,14,2026-11-26
+Girish,Trivedi,Kata-Vig,lakshit53@example.net,Website,Education,North,754758,4,2026-12-01
+Gautami,Boase,Tank-Borah,bhavyasetty@example.net,Website,IT,East,270281,7,2026-11-29
+Ryan,Kari,Mannan-Tailor,pbhargava@example.org,Referral,Healthcare,North,629077,13,2026-12-04
+Jeevika,Dixit,Khanna and Sons,trivenikala@example.net,Webinar,Healthcare,East,134365,14,2026-11-09
+Siddharth,Nagi,Narula PLC,kaisarna@example.org,Referral,Retail,South,911760,13,2026-12-01
+Harish,Pall,Dutta PLC,gaganchopra@example.net,Trade Show,Education,North,406113,20,2026-11-22
+Kabir,Bath,Comar-Jani,kapurfrado@example.org,Website,Healthcare,South,204569,15,2026-12-03
+Anvi,Nadig,"Kapadia, Tank and Bahri",ckhatri@example.com,Cold Call,Education,West,583025,5,2026-11-08
+Sai,Srinivas,Chacko PLC,dayalandrew@example.net,Webinar,Finance,South,980361,18,2026-11-13
+Lipika,Pandya,Bali-Kadakia,rayaan55@example.org,Cold Call,Education,East,619097,15,2026-11-28
+Tristan,Ramesh,"Choudhury, Hayre and Karnik",dhillonlogan@example.net,Webinar,Retail,West,398813,1,2026-11-18
+Azad,Ahuja,"Mahajan, Mukhopadhyay and Purohit",kharenitesh@example.org,Cold Call,Retail,East,796172,19,2026-11-19
+Warjas,Anne,Ganesh LLC,zaid88@example.org,Referral,Education,West,396922,11,2026-11-25
+Aayush,Madan,Luthra-Bakshi,kanand@example.net,Trade Show,Education,South,728720,9,2026-11-30
+Lohit,Dada,Anne and Sons,eiravati18@example.net,Webinar,Finance,North,558947,6,2026-11-16
+Qasim,Mani,"Bajaj, Salvi and Nagar",tarak57@example.com,Cold Call,Finance,North,175152,8,2026-11-28
+Baghyawati,Halder,Doshi and Sons,pkhosla@example.com,Webinar,Finance,North,574139,13,2026-11-06
+Pavani,Narasimhan,Ramaswamy Group,nakulsarkar@example.com,Website,Healthcare,East,287288,19,2026-12-04
+Kala,Borah,Mangal LLC,advaithrau@example.com,Website,IT,West,956924,16,2026-11-15
+Arya,Manne,Natarajan-Krishnan,aarinisengupta@example.org,Trade Show,Education,North,245472,6,2026-11-12
+Anirudh,Pau,"Rao, Bath and Varghese",jairajmohan@example.com,Webinar,Healthcare,South,242800,16,2026-11-11
+Shivansh,Shukla,Kunda-Mangat,rishigokhale@example.net,Referral,Healthcare,East,608131,10,2026-11-29
+William,Nadig,Palan-Thaman,sandalwilliam@example.com,Website,Retail,South,409381,15,2026-11-20
+Ekansh,Iyengar,Rai-Chauhan,chatresh53@example.org,Cold Call,Retail,North,671313,20,2026-11-30
+Harita,Kade,Saxena-Jaggi,sahajack@example.com,Website,Finance,North,912074,16,2026-11-12
+Shravya,Karan,Patla Inc,dgrewal@example.net,Webinar,IT,East,750015,0,2026-11-23
+Sai,Mody,"Yadav, Sheth and Sarma",wagleyasti@example.org,Trade Show,Healthcare,South,850190,5,2026-12-03
+Jagat,Trivedi,Gola PLC,sherereva@example.com,Website,Healthcare,West,224573,13,2026-11-12
+Zilmil,Bains,Tandon-Chahal,ayushanne@example.net,Webinar,Retail,South,400964,2,2026-12-05
+Ekapad,Kurian,"Varma, Baria and Sani",dugalnilima@example.com,Cold Call,Education,West,89285,5,2026-12-01
+Watika,Basak,Rajagopal and Sons,idas@example.net,Webinar,IT,North,378572,11,2026-11-23
+Madhavi,Ben,Goswami-Nagar,jagvitiwari@example.org,Cold Call,Retail,North,542841,11,2026-11-21
+Aarini,Mallick,Chauhan PLC,quincytandon@example.net,Webinar,Education,West,54487,0,2026-11-24
+Harini,Patil,"Panchal, Mody and Bajaj",forumsingh@example.net,Referral,Education,East,389403,14,2026-11-19
+Isha,Gade,"Subramanian, Wali and Savant",raiatharv@example.com,Website,Retail,East,218163,1,2026-11-15
+Tanay,Sarna,Vora Group,rayaansabharwal@example.net,Referral,Healthcare,East,220395,12,2026-11-07
+Warinder,Pillai,Saha LLC,qjha@example.net,Referral,Healthcare,West,429867,3,2026-12-01
+Darsh,Venkataraman,Ravi LLC,lekhasolanki@example.com,Webinar,IT,West,633390,12,2026-11-25
+Chanchal,Brar,Patil LLC,djha@example.com,Website,IT,West,994986,9,2026-11-14
+Gautami,Saraf,Sibal-Garde,rehaande@example.net,Website,IT,North,258795,6,2026-11-20
+Chakradev,Sen,Chandra Group,merchanturmi@example.org,Trade Show,Healthcare,East,324267,11,2026-11-13
+Dhruv,Sarma,Chada Ltd,lmemon@example.org,Cold Call,Retail,South,421136,6,2026-11-11
+Champak,Warrior,Radhakrishnan-Kale,comarshravya@example.org,Cold Call,Education,North,276172,14,2026-11-07
+Simon,Singh,Dora-Chander,benethan@example.org,Webinar,Retail,North,501524,19,2026-11-23
+Daksh,Ray,"Srinivas, Gour and Mahajan",patelmekhala@example.com,Trade Show,Education,North,459420,15,2026-11-17
+Samarth,Babu,Krish-Ganguly,joshua08@example.net,Webinar,IT,South,573285,16,2026-11-13
+Udarsh,Banik,Mukherjee-Hayer,zayyan89@example.com,Cold Call,Retail,North,266881,13,2026-11-15
+Naksh,Mani,"Arora, Batta and Goda",vasudha62@example.net,Webinar,Finance,East,171035,3,2026-11-18
+Yug,Kothari,"Sawhney, Dave and Doshi",adutta@example.org,Cold Call,Healthcare,West,809359,5,2026-12-03
+Chakrika,Chaudhary,"Walia, Tripathi and Hari",ssharaf@example.org,Trade Show,Healthcare,East,716023,8,2026-11-16
+Jagvi,Chaudry,Chand PLC,ochahal@example.net,Webinar,Healthcare,East,922765,18,2026-11-06
+Upkaar,Dhaliwal,"Chahal, Chowdhury and Srinivasan",asane@example.com,Webinar,Healthcare,West,61949,8,2026-11-28
+Harrison,Narain,"Goyal, Uppal and Wali",prakashvedika@example.com,Cold Call,Finance,East,467206,7,2026-11-25
+Vincent,Raju,Varughese LLC,hayerindali@example.com,Website,IT,West,990334,11,2026-11-22
+Hritik,Reddy,"Menon, Kala and Patel",zarnabaral@example.org,Referral,Education,West,269401,2,2026-12-03
+Radha,Saraf,Trivedi Group,rajuanvi@example.com,Cold Call,Retail,North,568823,19,2026-11-11
+Ekantika,Prabhakar,Dhar-Upadhyay,warhidesai@example.net,Referral,Healthcare,East,806648,10,2026-11-10
+Bhavini,Ranganathan,Trivedi-Korpal,aahana01@example.com,Website,IT,North,451557,11,2026-11-06
+Kashish,Ranganathan,Choudhry Inc,akadakia@example.net,Webinar,IT,West,460954,5,2026-11-12
+Zehaan,Badami,Bajwa Inc,naksh29@example.net,Website,IT,West,456380,13,2026-11-22
+Neelima,Devi,Chandran-Chadha,iraj@example.com,Trade Show,IT,East,144073,12,2026-11-21
+Manthan,Grewal,Iyengar-Sachdev,hemanginitiwari@example.com,Trade Show,Education,South,122222,16,2026-11-06
+Isaac,Brar,Suri-Jain,radhika59@example.net,Referral,IT,East,590490,20,2026-12-05
+Vaishnavi,Dasgupta,Garg Ltd,rachit01@example.org,Trade Show,Healthcare,South,729112,2,2026-12-03
+Theodore,Gade,Saraf and Sons,pthaker@example.org,Webinar,,North,339340,12,2026-11-16
+Janaki,Golla,"Mangat, Setty and Jani",kevinvala@example.org,Webinar,Education,West,771846,19,2026-11-21
+Hemang,Bhavsar,"Shetty, Ghosh and Ramanathan",jgoyal@example.org,Trade Show,Finance,South,245041,12,2026-11-10
+Vihaan,Prakash,Tara-Dada,mahika78@example.org,Cold Call,Healthcare,South,309414,9,2026-11-16
+Nathan,Kurian,Borah-Virk,uchauhan@example.org,Cold Call,Education,North,526935,14,2026-11-16
+Kritika,Sethi,"Shenoy, Kurian and Palla",ikbalarya@example.org,Trade Show,Healthcare,South,295637,15,2026-11-12
+Anmol,Pathak,Hayer-Nayak,bnagy@example.org,Trade Show,Education,North,487619,14,2026-12-05
+Tamanna,Dara,Mangal-Deep,mandaarunima@example.org,Webinar,Healthcare,South,818544,20,2026-11-07
+Warhi,Gupta,Buch LLC,vamakshi94@example.net,Trade Show,Finance,West,95814,13,2026-11-09
+Pavani,Ray,Sanghvi-Dyal,sahotathomas@example.org,Referral,Finance,South,281512,19,2026-11-14
+Nidhi,Salvi,"Vaidya, Natarajan and Behl",qsridhar@example.org,Webinar,Retail,South,890346,14,2026-11-14
+Yoshita,Sandhu,Gaba-Venkataraman,rbadal@example.org,Referral,Finance,East,482459,11,2026-11-28
+Omkaar,Pall,Dubey-Hayer,rohanom@example.org,Trade Show,Healthcare,East,73005,12,2026-11-06
+Omaja,Walla,Kalita-Srinivas,chandqadim@example.com,Website,Healthcare,West,644799,1,2026-11-25
+Arunima,Karpe,"Kara, Barad and Dara",riya41@example.com,Trade Show,Education,South,118535,18,2026-11-22
+Chandran,Amble,Chawla Ltd,iaurora@example.com,Webinar,Retail,South,487605,7,2026-11-06
+Owen,Khanna,"Bhargava, Lall and Murty",qdevi@example.org,Website,Education,South,489170,3,2026-11-14
+Vinaya,Khare,Tripathi LLC,vansha43@example.org,Cold Call,Finance,West,105807,6,2026-11-12
+George,Bhargava,Verma-Tandon,barmankeya@example.net,Trade Show,IT,East,314294,4,2026-11-18
+Arjun,Dua,Lal and Sons,adeshmukh@example.com,Trade Show,IT,East,444609,7,2026-11-24
+Pavani,Borra,"Tripathi, Thakkar and Sachdeva",choprafitan@example.net,Referral,IT,West,412351,18,2026-11-07
+Lucky,Datta,Bhatnagar LLC,vanshataneja@example.org,Cold Call,Healthcare,South,378638,20,2026-11-23
+Bhavani,Tank,Raghavan-Cheema,badamifaras@example.com,Trade Show,Finance,North,488065,1,2026-11-09
+Ikshita,Nori,"Bajaj, Dutt and Luthra",kharedev@example.org,Webinar,Healthcare,East,618373,1,2026-12-04
+Sai,Tara,Dhillon-Verma,gmadan@example.net,Cold Call,Finance,East,863185,9,2026-11-09
+Gautami,Sundaram,"Uppal, Narayanan and Ghosh",ganeshkrish@example.net,Referral,Finance,East,377252,4,2026-11-06
+Eta,Panchal,Varghese Inc,hmunshi@example.com,Website,IT,East,149096,17,2026-12-02
+Amara,Madan,"Parsa, Din and Srinivasan",bhavikakothari@example.net,Webinar,IT,North,482424,4,2026-12-03
+Pavani,Sharaf,"Kannan, Bora and Parsa",harileela@example.com,Website,Healthcare,West,989500,9,2026-12-02
+Keya,Yohannan,Kala-Nagarajan,wazir78@example.net,Trade Show,IT,East,903568,14,2026-11-23
+Bhavani,Subramaniam,Sanghvi Inc,xpalla@example.org,Referral,Education,North,907525,3,2026-11-22
+Rushil,Dutta,Raman-Dey,pantzaid@example.com,Trade Show,IT,East,139913,6,2026-11-17
+Robert,Datta,Walia LLC,alexandershenoy@example.net,Cold Call,Finance,North,62210,20,2026-11-06
+Waida,Nayak,Sanghvi Inc,cbadami@example.net,Website,Education,West,965895,0,2026-11-13
+Udarsh,Khanna,"Sahota, Dhawan and Garg",udantnanda@example.com,Cold Call,IT,South,53468,12,2026-11-13
+Qabil,Mahal,Badal-Kakar,kashvi92@example.org,Website,Healthcare,South,709726,1,2026-11-09
+Rachita,Merchant,Virk-Loyal,udani@example.com,Webinar,IT,South,549968,2,2026-12-05
+Chanchal,Bora,"Seshadri, Mahajan and Kashyap",qgoyal@example.org,Website,Education,South,210639,1,2026-11-10
+Pranav,Som,Minhas-Sarna,panchalqarin@example.com,Cold Call,Education,South,650687,1,2026-11-11
+Isaac,Sengupta,Parikh Ltd,ekantakadakia@example.com,Referral,Healthcare,West,616091,5,2026-11-11
+Zinal,Sami,Doshi-Gulati,isaacshanker@example.com,Trade Show,IT,North,404737,10,2026-11-13
+Ayaan,Mann,Dyal Inc,khannafrederick@example.org,Cold Call,Healthcare,South,848169,5,2026-11-06
+Anmol,Wable,Anand-Brahmbhatt,jvarkey@example.net,Website,Healthcare,North,334685,13,2026-11-24
+Yash,Barad,"Mittal, Kurian and Misra",subramaniamadvik@example.com,Referral,Retail,South,478368,4,2026-11-24
+Prisha,Dugar,Tak Ltd,yadavi69@example.net,Cold Call,Healthcare,South,309822,8,2026-11-15
+Shivansh,Pal,Saini-Mutti,rachita41@example.org,Website,Retail,West,575808,16,2026-11-16
+Rudra,Sandal,Parmer-Bakshi,krisha21@example.net,Webinar,IT,North,487020,14,2026-12-02
+Kalpit,Bal,Prakash PLC,siddharth88@example.net,Trade Show,Finance,North,812538,14,2026-11-06
+Ekapad,Deep,Som-Iyengar,vyanjana71@example.com,Trade Show,Retail,West,269927,11,2026-12-04
+Meghana,Borde,Ramesh-Bawa,eesha77@example.com,Referral,Healthcare,East,262033,10,2026-12-04
+Libni,Dugal,Pandit-Shan,ewarrior@example.org,Trade Show,Retail,South,691018,12,2026-11-23
+Zehaan,Date,Butala-Sabharwal,contractoridika@example.org,Trade Show,Education,West,255171,6,2026-11-18
+Advika,Ramesh,"Barad, Mistry and Chadha",isha45@example.com,Cold Call,Education,West,484303,8,2026-11-12
+Rachit,Basu,Dada-Mand,jasmitbajwa@example.org,Referral,IT,West,661324,16,2026-11-17
+Zilmil,Bhandari,"Nagarajan, Gaba and Nazareth",advayvaidya@example.net,Website,IT,West,774038,2,2026-11-22
+Sudiksha,Mallick,Choudhary LLC,bimalagupta@example.net,Cold Call,Healthcare,South,176460,9,2026-11-17
+Vasudha,Nayar,"Sabharwal, Dasgupta and Kant",upadhritigulati@example.net,Referral,Finance,East,690774,19,2026-11-26
+Meghana,Raman,"Nair, Patil and Vohra",lakshit82@example.com,Trade Show,Retail,West,601363,19,2026-12-04
+Harish,Nagar,"Korpal, Panchal and Kumar",kthakur@example.org,Webinar,Education,South,511267,5,2026-11-19
+Yug,Raju,"Kunda, Yadav and Nayar",omajarajagopal@example.org,Webinar,Healthcare,West,320328,6,2026-11-11
+Anya,Varty,Manne Group,hmani@example.net,Webinar,Education,East,757256,14,2026-11-10
+Nidra,Pillai,Nadig-Vaidya,sulevictor@example.net,Trade Show,Education,East,873481,15,2026-11-21
+Yutika,Talwar,"Rajagopal, Malhotra and Balan",labanbail@example.org,Webinar,IT,North,106904,5,2026-11-30
+Yashica,Narayan,"Luthra, Khalsa and Natarajan",parikhbhanumati@example.org,Website,Retail,South,391716,12,2026-12-04
+Priya,Kapoor,"Chawla, Ratta and Brar",lalabina@example.org,Website,Retail,West,206175,19,2026-12-02
+Mohini,Soman,"Walla, Manda and Sachdev",urmi25@example.com,Referral,Education,West,947904,12,2026-11-22
+Kamya,Sinha,"Chand, Misra and Rana",kala25@example.net,Trade Show,IT,West,923294,9,2026-11-30
+Chatura,Date,Yogi-Ahluwalia,krishagastya@example.org,Webinar,Healthcare,North,50884,17,2026-11-11
+Kashish,Saraf,Walla-Jayaraman,bishakha03@example.net,Cold Call,IT,North,927330,15,2026-11-20
+Qasim,Pingle,Lanka and Sons,varsha76@example.net,Referral,IT,South,559990,8,2026-12-01
+Siddharth,Barad,"Sankaran, Banik and Kar",sahnirachit@example.com,Website,Finance,North,505052,3,2026-11-16
+Gaurika,Ramachandran,Thakur-Sen,faqid64@example.org,Website,IT,East,907091,9,2026-11-28
+Dalbir,Talwar,Yadav PLC,lkhanna@example.net,Referral,Education,East,904814,11,2026-11-10
+Unnati,Mall,Sahota and Sons,bosekamya@example.org,Trade Show,Healthcare,South,96489,11,2026-12-02
+Rudra,Pandya,Kulkarni Group,eshanachaudhry@example.net,Webinar,Healthcare,East,526419,20,2026-11-21
+Chakradhar,Toor,Bhat-Nagar,wazir95@example.com,Webinar,Healthcare,North,880924,9,2026-11-12
+Amol,Nazareth,Sem Ltd,ranganathandaniel@example.org,Trade Show,Healthcare,West,420057,9,2026-11-18
+Ekaraj,Kota,Trivedi-Nath,kumerwazir@example.com,Trade Show,Finance,West,835734,18,2026-12-04
+Bakhshi,Dhingra,"Edwin, Garg and Nair",vyanjana90@example.com,Website,Education,South,386272,2,2026-11-15
+Kamala,Bala,"D’Alia, Behl and Dara",rachita44@example.net,Referral,IT,North,823637,1,2026-11-20
+Netra,Rege,Om LLC,tnarain@example.com,Website,Finance,East,312168,9,2026-11-13
+Warda,Bhandari,Khurana LLC,emand@example.org,Trade Show,Finance,North,339666,13,2026-11-19
+Vrinda,Bose,"Desai, Som and Bhakta",qkapur@example.net,Cold Call,Education,West,610324,16,2026-11-28
+Logan,Sandhu,Sethi Ltd,patrick25@example.net,Cold Call,Healthcare,East,488897,12,2026-11-20
+Prisha,Magar,Murthy-Shroff,obrar@example.org,Referral,Retail,West,599414,2,2026-11-27
+Atharv,Bassi,Shanker-Banerjee,krishachoudhary@example.net,Referral,Education,North,747883,10,2026-11-10
+Wridesh,Sarkar,"Tripathi, Som and Nayar",nchaudry@example.com,Trade Show,IT,North,932464,11,2026-11-16
+Yashvi,Shroff,"Sant, Ganesan and Dugar",szacharia@example.com,Trade Show,Healthcare,South,366422,4,2026-11-23
+Mason,Varma,Sachar Ltd,joshisanya@example.org,Referral,Finance,South,213907,19,2026-11-26
+Lekha,Dalal,Pall-Dalal,owenbassi@example.com,Referral,Retail,South,300629,15,2026-12-01
+Luke,Bahri,Thaker and Sons,qupadhyay@example.org,Cold Call,Retail,West,849897,17,2026-11-29
+Unni,Seshadri,Loke PLC,wvohra@example.org,Webinar,Finance,East,285552,6,2026-11-21
+Anika,Choudhury,Narayanan-Date,samaksh55@example.com,Referral,IT,West,698024,13,2026-11-11
+Ekalinga,Nigam,Kulkarni-Sachdeva,tejaswali@example.com,Trade Show,Education,West,801470,11,2026-12-04
+Jagdish,Pradhan,"Saran, Rout and Doshi",thakkareta@example.com,Website,Finance,East,411260,19,2026-11-23
+Umang,Karpe,Misra Inc,zmann@example.net,Website,Healthcare,West,988981,12,2026-11-09
+Hitesh,Murthy,Divan LLC,xsoni@example.com,Referral,IT,South,583036,12,2026-12-01
+Anthony,Kalita,Prabhakar-Sarin,hemang61@example.org,Cold Call,Retail,West,550590,12,2026-11-09
+Faras,Sastry,Oommen-Gera,praneelmadan@example.net,Webinar,IT,West,151255,11,2026-11-14
+Hema,Shankar,Soman-Cheema,usunder@example.net,Website,Finance,East,247636,3,2026-11-20
+Eiravati,Virk,Dhar PLC,garimawable@example.com,Cold Call,Education,South,573555,17,2026-11-13
+Balvan,Das,Mohan-Sarkar,sdeo@example.com,Cold Call,Education,East,943395,18,2026-12-04
+Udyati,Mane,Khare-Vala,jagatsharaf@example.net,Trade Show,IT,North,376087,1,2026-12-03
+Eshana,Krishnan,"Kant, Merchant and Kalita",prabhuzarna@example.net,Cold Call,Healthcare,North,870664,4,2026-11-14
+Ria,Tata,Puri-Dutta,cmajumdar@example.com,Trade Show,Retail,West,961648,5,2026-11-17
+Hema,Swaminathan,Dash Group,warriorchampak@example.com,Website,Finance,North,145620,3,2026-11-08
+Jeevika,Sane,"Varkey, Mody and Chakraborty",sanyakohli@example.net,Referral,Education,West,971056,2,2026-11-10
+Lavanya,Walla,Ravel and Sons,gbhardwaj@example.org,Cold Call,IT,East,690405,20,2026-12-01
+Zaitra,Bhalla,Sanghvi-Bala,bakhshi67@example.org,Webinar,Retail,North,139689,1,2026-11-07
+Chandran,Dutt,Chahal Inc,toormaanas@example.net,Webinar,Retail,East,778449,11,2026-12-02
+Brijesh,Ghose,Yogi PLC,ramanathanchasmum@example.com,Trade Show,Retail,West,982847,2,2026-11-28
+Turvi,Sehgal,Manda Inc,elad@example.com,Trade Show,IT,East,169550,3,2026-11-20
+Jagdish,Devan,Kaur PLC,widisha43@example.net,Trade Show,Healthcare,East,946508,17,2026-11-06
+Ishaan,Sem,Gokhale Group,bhanumatimerchant@example.com,Trade Show,Healthcare,West,759298,7,2026-11-08
+Theodore,Sarma,Nayak PLC,tejasshah@example.com,Trade Show,,North,494278,11,2026-11-15
+Ubika,Grover,Prakash-Raju,senguptateerth@example.org,Referral,Finance,East,556957,16,2026-11-18
+William,Rastogi,Hans-Gupta,zansi00@example.net,Trade Show,IT,West,550149,0,2026-12-01
+Ranbir,Walia,Rout-Kapadia,msinha@example.org,Webinar,Retail,East,374553,14,2026-11-18
+Xiti,Venkatesh,Pandit-Tara,battasamesh@example.org,Website,Healthcare,West,343212,14,2026-11-14
+Bimala,Radhakrishnan,Hans-Dhar,niharikasachar@example.com,Webinar,Finance,West,271659,13,2026-11-23
+Hardik,Singhal,Hans-Kant,faraj70@example.com,Website,Finance,South,311805,4,2026-11-07
+Damyanti,Edwin,Sengupta-Ganesh,davidbhatt@example.com,Webinar,Healthcare,South,844348,13,2026-11-07
+Amol,Prakash,Kamdar-Memon,menonbahadurjit@example.com,Referral,Healthcare,West,990007,3,2026-11-24
+Pooja,Iyengar,Sarin-Basu,ryanmander@example.org,Referral,Retail,West,695239,0,2026-11-19
+Daniel,Chahal,Pandya Inc,onveerdalal@example.net,Trade Show,Healthcare,South,85241,19,2026-11-29
+Nandini,Gopal,"Banerjee, Mann and Halder",yoshitanadig@example.com,Trade Show,Education,North,218546,12,2026-11-18
+Adweta,Sood,"Khosla, Prakash and Dugar",karizayyan@example.com,Trade Show,Retail,East,97623,7,2026-11-13
+Chavvi,Kara,Sur-Ravel,fshroff@example.com,Trade Show,Retail,South,975821,0,2026-12-05
+Benjamin,Kalla,"Mangal, Chhabra and Narayan",wbatra@example.net,Trade Show,Finance,West,300067,3,2026-11-14
+Manbir,Merchant,"Bandi, Bal and Wason",qarinpalan@example.net,Website,Healthcare,East,664015,9,2026-11-20
+Saksham,Jhaveri,Kala Group,sastryraksha@example.com,Webinar,Finance,West,736680,3,2026-11-25
+Udyati,Dave,Sinha Ltd,utkarshpatla@example.com,Website,Education,South,80726,8,2026-11-17
+Gabriel,Magar,"Walia, Lanka and Devi",dharrajeshri@example.org,Website,Healthcare,North,626713,17,2026-11-21
+Caleb,Kulkarni,Jain Group,yrao@example.org,Cold Call,Retail,South,168548,4,2026-11-24
+Vedika,Rastogi,Ahluwalia-Deshmukh,niharika62@example.org,Referral,Retail,South,140275,9,2026-11-21
+Jack,Mammen,Halder-Konda,brijesh35@example.org,Webinar,IT,North,722612,18,2026-12-01
+Vanya,Kamdar,Upadhyay and Sons,theodore32@example.net,Website,Retail,West,940136,2,2026-11-23
+Unni,Sastry,Chana Inc,xbaria@example.com,Trade Show,Healthcare,West,560451,1,2026-11-28
+Nicholas,Muni,Sandal Inc,girish24@example.org,Trade Show,Healthcare,South,454924,2,2026-11-08
+Falguni,Salvi,"Hari, Halder and Tank",fiyengar@example.org,Referral,IT,North,538002,9,2026-11-07
+Zayyan,Mistry,Pathak Ltd,krish56@example.org,Website,Healthcare,East,953339,8,2026-11-19
+Panini,Dhar,Yohannan-Parekh,evarkey@example.net,Webinar,IT,West,206389,2,2026-11-09
+Wishi,Prabhakar,Gupta Ltd,vdoctor@example.org,Cold Call,IT,North,312867,15,2026-11-28
+Warinder,Bains,"Reddy, Bali and Anand",gchandran@example.com,Webinar,Retail,North,357696,6,2026-11-16
+Chanchal,Pai,Butala LLC,wnaik@example.org,Webinar,,West,305709,14,2026-11-30
+Vedant,Kala,"Kale, Vig and Sandhu",lapte@example.com,Cold Call,Education,West,300164,19,2026-11-23
+Idika,Keer,Misra-Tripathi,reva32@example.com,Webinar,Finance,West,128056,7,2026-11-29
+Pavani,Dube,Golla-Arya,prisha20@example.net,Cold Call,,West,513339,2,2026-11-17
+Jeevika,Sane,"Varkey, Mody and Chakraborty",sanyakohli@example.net,Referral,Education,West,971056,2,2026-11-10
+Dev,Oza,Dada LLC,radhakrishnannilima@example.net,Cold Call,Healthcare,South,539368,9,2026-11-22
+Waida,Bajwa,Padmanabhan-Char,chaudhuriadvika@example.net,Webinar,IT,West,438477,6,2026-11-24
+Kavya,Oza,Batta PLC,achana@example.net,Website,,South,885471,0,2026-11-26
+Aadhya,Vora,Narayanan-Pal,bgarde@example.net,Trade Show,Finance,South,883729,17,2026-11-16
+Alka,Lall,Grover LLC,vpatel@example.net,Website,IT,South,544379,0,2026-11-11
+Shivansh,Tara,"Sankaran, Kamdar and Kale",ronithdyal@example.org,Referral,,East,65799,5,2026-12-03
+Agastya,Gulati,Setty Group,onkarkeer@example.org,Cold Call,Healthcare,South,396968,8,2026-11-12
+Qarin,Vala,"Comar, Nazareth and Bhattacharyya",ogala@example.org,Website,Healthcare,North,481762,3,2026-11-08
+Sudiksha,Deol,Deep Group,periinaya@example.org,Website,Retail,East,455537,5,2026-11-23
+Gaurav,Sarna,"Chatterjee, Acharya and Bahri",gaurika22@example.net,Trade Show,Retail,West,429030,16,2026-11-18
+Wyatt,Patel,Arya LLC,amrita43@example.org,Cold Call,,North,938324,3,2026-11-24
+Jatin,Solanki,"Ben, Goswami and Dara",rayjeet@example.net,Trade Show,Finance,West,619460,17,2026-11-06
+Anamika,Korpal,"Kapadia, Tandon and Dhar",rakshadhillon@example.com,Website,Finance,East,287798,15,2026-11-07
+George,Misra,Sachdev-Dhaliwal,qabil25@example.net,Webinar,Healthcare,East,424387,5,2026-11-26
+Aadhya,Bandi,Sidhu Inc,waglechavvi@example.org,Referral,Retail,West,135927,2,2026-11-07
+Shaurya,Basak,Chand-Sibal,pahalmanne@example.com,Trade Show,Education,West,219930,6,2026-11-09
+Yashoda,Sha,Nagi PLC,zarnanarayan@example.org,Cold Call,Retail,North,199289,8,2026-11-25
+Aarnav,Kashyap,Vasa-Basu,bordeneelima@example.org,Cold Call,Education,North,879130,11,2026-11-15
+Sai,Ravel,Balakrishnan-Sarma,nairchasmum@example.org,Webinar,Education,East,642385,10,2026-11-29
+Ira,Goel,Mitter-Acharya,rakshakeer@example.com,Trade Show,Education,North,541868,3,2026-11-21
+Hiral,Dara,"Nori, Chana and Bahri",ttata@example.com,Trade Show,Education,South,212246,15,2026-11-26
+Wridesh,Grewal,Loke-Master,dasskavya@example.net,Website,Finance,North,824368,17,2026-11-16
+Nidhi,Chand,Iyengar-Ranganathan,nagarajanyashasvi@example.net,Cold Call,Finance,South,448676,17,2026-11-20
+Nandini,Garde,Bhatt LLC,jeremiahviswanathan@example.org,Website,Finance,West,628478,13,2026-11-23
+Eshana,Chanda,"Babu, Char and Butala",ranbir61@example.org,Website,Retail,North,957565,11,2026-11-25
+Idika,Narasimhan,"Prabhakar, Guha and Majumdar",rehaan91@example.com,Webinar,Retail,North,320343,2,2026-11-18
+Vansha,Chandra,Rama-Bhatnagar,george03@example.net,Cold Call,Retail,West,335037,12,2026-11-10
+Faraj,Wadhwa,Deep PLC,ekansh24@example.net,Webinar,Healthcare,East,833790,13,2026-12-05
+Jai,Lata,Madan and Sons,samarbains@example.com,Trade Show,Retail,West,990790,5,2026-11-16
+Harshil,Sama,Gill Ltd,yoshitabedi@example.org,Website,Finance,West,805276,10,2026-11-13
+Abhiram,Khatri,Karan PLC,gardevarenya@example.org,Cold Call,Finance,East,475505,2,2026-11-19
+Kashish,Keer,Ganesh PLC,mistrychampak@example.net,Website,Retail,North,657727,11,2026-11-15
+Logan,Bera,Mallick-Kunda,sagaranamika@example.net,Webinar,Finance,South,744180,8,2026-11-09
+Samarth,Anand,Chowdhury-Chauhan,liamgole@example.com,Trade Show,Education,West,456045,7,2026-11-18
+Benjamin,Chaudhari,"Kala, Cherian and Basu",isaac03@example.net,Trade Show,Education,East,955674,12,2026-11-15
+Daksha,Loke,Swamy-Sangha,mohini25@example.org,Webinar,IT,North,257356,20,2026-11-10
+Harini,De,"Pathak, Pall and Shenoy",jbalan@example.net,Trade Show,Retail,West,856814,9,2026-12-03
+Raksha,Hayre,Oza LLC,modyneelima@example.net,Trade Show,Finance,East,391819,6,2026-11-12
+Wyatt,Shenoy,Narayan Ltd,girishpathak@example.org,Trade Show,IT,West,526089,16,2026-11-10
+Irya,Lata,Gulati Group,ztalwar@example.org,Referral,Finance,South,299461,3,2026-12-04
+Luke,Shan,Ahuja LLC,anjali49@example.net,Trade Show,IT,North,348910,2,2026-11-30
+Joshua,Bahl,Tella-Palla,gardesamesh@example.org,Referral,Healthcare,North,405627,12,2026-11-27
+Wriddhish,Bhagat,Ramakrishnan PLC,bhallaeta@example.org,Cold Call,Retail,East,705322,16,2026-11-12
+Nirja,Dutta,Dhillon Ltd,schadha@example.net,Cold Call,Education,North,442901,4,2026-12-02
+Christopher,Bajaj,Loke PLC,gaurangiranganathan@example.org,Referral,Finance,North,323441,17,2026-11-16
+Yatin,Gara,Sachar-Sood,fsachdeva@example.net,Trade Show,Education,South,430133,17,2026-11-18
+Ladli,Bava,Bhargava-Sani,kiaan32@example.net,Cold Call,Healthcare,South,500081,20,2026-11-21
+Maya,Dash,"Behl, Wagle and Deshpande",karpeojasvi@example.com,Cold Call,Education,West,367508,19,2026-11-29
+Jacob,Nayar,Sawhney-Pandya,wridesh14@example.org,Webinar,,South,327501,2,2026-11-20
+Krisha,Sahni,Grover LLC,garaanjali@example.com,Webinar,Retail,East,885457,20,2026-11-09
+Gaurav,Raja,"Cheema, Keer and Walia",ibhatia@example.org,Cold Call,Retail,West,745928,20,2026-12-01
+Eesha,Borde,Kulkarni-Sen,chawlasamaksh@example.net,Referral,Healthcare,West,313319,1,2026-11-27
+Anvi,Kala,Rattan Group,yadavigole@example.net,Referral,Healthcare,West,204920,7,2026-11-07
+Amara,Agarwal,"Balay, Guha and Patil",harinakshi13@example.com,Website,Healthcare,North,629958,14,2026-11-24
+Logan,Pradhan,"Kapoor, Saha and Nadkarni",nidrakurian@example.org,Webinar,Finance,East,930303,4,2026-11-20
+Pranit,Morar,"Sami, De and Saran",msethi@example.org,Referral,Retail,North,265565,17,2026-11-18
+Vaishnavi,Kala,De Inc,chaudhurishravya@example.org,Trade Show,Finance,West,299136,16,2026-11-28
+Balhaar,Chatterjee,"Balan, Venkatesh and Madan",warinder89@example.net,Website,Finance,East,66547,5,2026-12-04
+Daniel,Rout,"Dara, Sridhar and Bhatnagar",iedwin@example.net,Website,Education,East,841638,4,2026-11-22
+Frado,Mukhopadhyay,Khosla-Sehgal,lbansal@example.org,Website,Retail,North,441330,16,2026-11-16
+Ekantika,Rajan,Menon Group,nitarachaudhari@example.net,Trade Show,Retail,West,860707,7,2026-11-24
+Laksh,Bhatt,Sahota-Bhatti,madhavi10@example.org,Referral,Retail,West,72876,3,2026-11-23
+Pahal,Sabharwal,Tailor-Narula,lavanyaramaswamy@example.net,Trade Show,Healthcare,North,750305,17,2026-11-11
+Raksha,Dhar,Badami LLC,lgoswami@example.org,Trade Show,IT,South,556545,15,2026-11-20
+Gagan,Sur,Srivastava Group,jayaramanoni@example.com,Webinar,Education,West,699813,7,2026-11-09
+Balendra,Rama,Subramaniam-Desai,tanayparekh@example.com,Webinar,Retail,North,108014,2,2026-11-25
+Rajeshri,Tank,"Din, Mane and Pant",wvenkataraman@example.org,Webinar,Retail,North,595175,17,2026-11-14
+Leena,Kara,"Dubey, Peri and Bora",chakrabartiwaida@example.com,Cold Call,Finance,West,840371,8,2026-11-22
+Chatresh,Radhakrishnan,Sood PLC,vermaoeshi@example.com,Webinar,Healthcare,East,912253,11,2026-11-16
+Abha,Kala,"Kuruvilla, Dhaliwal and Butala",balvan49@example.com,Referral,Education,South,635549,17,2026-12-01
+Reyansh,Subramanian,Chandra Group,kpanchal@example.net,Cold Call,Education,East,418900,14,2026-11-15
+Upkaar,Khurana,Chanda and Sons,aachal22@example.net,Webinar,Finance,West,520646,17,2026-11-14
+Adya,Seth,Sood Group,deepa68@example.net,Website,Finance,North,797949,1,2026-11-30
+Onkar,Parikh,Dubey LLC,edasgupta@example.org,Trade Show,Finance,West,517080,12,2026-11-06
+Mohammed,Saraf,"Dutta, Naik and Wali",moraraarna@example.org,Cold Call,IT,North,470172,15,2026-12-03
+Gaurangi,Sanghvi,Dua LLC,victor38@example.org,Webinar,Retail,North,357057,15,2026-11-19
+Eiravati,Dewan,Hegde and Sons,damyanti11@example.com,Cold Call,Finance,South,393194,13,2026-12-05
+Lakshmi,Bala,"Lal, Nath and Chaudhary",mbaria@example.org,Website,,East,777497,3,2026-11-19
+Peter,Memon,Bala-Gera,npandya@example.org,Cold Call,Education,South,365029,10,2026-11-13
+Ishaan,Chander,Dass Inc,aishani36@example.net,Cold Call,Finance,West,796606,20,2026-11-26
+Dalaja,Palla,Dubey Ltd,kiaanmani@example.com,Webinar,Education,South,853673,20,2026-11-09
+Aarnav,Bhardwaj,Morar-Sura,ladli53@example.com,Website,Retail,North,177885,7,2026-11-28
+Yashica,Shan,"Agate, Bhavsar and Sha",kalitarishi@example.com,Trade Show,Healthcare,West,893726,9,2026-11-19
+Pranit,Peri,"Bali, Mallick and Cheema",tamanna98@example.org,Cold Call,Healthcare,East,190829,10,2026-11-06
+Tara,Sami,"Gera, Lal and Sodhi",tanmayishroff@example.org,Website,Education,South,512305,8,2026-11-27
+Damini,Padmanabhan,Chawla and Sons,arorarishi@example.com,Cold Call,Retail,East,862402,9,2026-11-27
+Ishanvi,Banik,"Menon, Kalla and Shroff",xpatla@example.org,Webinar,Education,North,579979,4,2026-11-25
+Teerth,Merchant,"Bal, Lata and Nigam",uoak@example.org,Referral,Finance,West,389320,7,2026-11-19
+Ganga,Divan,Goyal PLC,omishaanne@example.net,Website,IT,East,78783,12,2026-12-02
+Anya,Mody,Sarma Ltd,nimratkrishnamurthy@example.com,Cold Call,Education,East,734781,5,2026-11-10
+Ridhi,Parekh,Agate and Sons,narora@example.org,Referral,Healthcare,North,847097,2,2026-11-26
+Champak,Dua,Chana PLC,masonanand@example.com,Website,Finance,South,644223,12,2026-11-13
+Jhalak,Rama,Jhaveri Inc,aarna77@example.net,Website,Education,West,800413,15,2026-11-11
+Vidhi,Sunder,"Lalla, Dutt and Keer",thamandevansh@example.org,Webinar,Education,West,299433,6,2026-12-03
+Charvi,Chandra,"Mani, Dhillon and Bath",lalakiaan@example.com,Trade Show,,North,976251,1,2026-11-23
+Zehaan,Andra,Korpal and Sons,hitesh52@example.net,Webinar,Healthcare,South,438848,2,2026-11-23
+Raksha,Venkatesh,Ramachandran PLC,laludyati@example.com,Trade Show,IT,East,336643,2,2026-11-16
+Faras,Kamdar,Date-Banerjee,pillaiadvika@example.net,Referral,IT,South,262705,0,2026-11-24
+Abha,Bora,Cheema PLC,pchandra@example.com,Webinar,Education,East,63266,13,2026-11-16
+Nachiket,Mitter,"Bhatnagar, Sachar and Varughese",odeep@example.org,Referral,IT,West,231043,14,2026-11-24
+Dalbir,Sule,"Sachdeva, Sangha and Dubey",chatresh00@example.com,Referral,Education,East,348505,20,2026-11-10
+Aarush,Sen,"Bhagat, Vaidya and Dada",turvi44@example.org,Website,Education,North,591722,6,2026-11-18
+Warinder,Sood,"Tandon, Lad and Dewan",dayalpriya@example.net,Trade Show,IT,South,253440,10,2026-11-26
+Xiti,Ramanathan,Palan-Savant,unni93@example.com,Webinar,Healthcare,South,148867,1,2026-11-17
+Wazir,Date,Sunder-Sood,kumerdalaja@example.net,Cold Call,Healthcare,North,660610,18,2026-11-14
+Sanaya,Balay,Radhakrishnan-Saran,meeramital@example.net,Webinar,Retail,East,716459,14,2026-11-25
+Laksh,Ramakrishnan,"Sem, Kumer and Chopra",samarth93@example.net,Website,Finance,North,776648,17,2026-11-15
+Faqid,Kapur,"Borah, Viswanathan and Soman",gerayachana@example.net,Referral,Retail,East,410971,5,2026-11-19
+Chaman,Wable,Bhatnagar LLC,schhabra@example.net,Website,Healthcare,West,731403,2,2026-11-09
+Adya,Pant,Rau-Nazareth,nitara86@example.org,Trade Show,Retail,North,983745,13,2026-11-20
+Anya,Srinivasan,"Mane, Varma and Narayan",keersathvik@example.org,Cold Call,Retail,South,847273,10,2026-11-09
+Zashil,Sawhney,Varkey-Gala,anay48@example.net,Cold Call,Healthcare,West,233388,17,2026-11-10
+Kritika,Raju,"Randhawa, Tripathi and Samra",virknetra@example.net,Webinar,Healthcare,South,659908,1,2026-12-03
+Jack,Balakrishnan,Kala LLC,sidhujhalak@example.com,Cold Call,IT,East,679575,9,2026-11-30
+Laban,Balay,Ganesan Group,dmukherjee@example.net,Trade Show,Finance,North,721736,6,2026-11-15
+Mugdha,Suresh,Agate-Gera,contractorcharan@example.com,Website,IT,North,694883,19,2026-11-25
+Saumya,Suresh,Nayar PLC,manyadixit@example.com,Cold Call,Healthcare,North,611654,6,2026-11-24
+Neha,Varty,Ghose-Bose,kiaan20@example.net,Referral,Education,South,756765,1,2026-11-07
+Zaitra,Goswami,Chanda LLC,chandresh45@example.org,Cold Call,Retail,North,116412,8,2026-11-13
+Pallavi,Shankar,Raval-Narang,isaiah44@example.org,Website,Retail,West,316659,18,2026-11-12
+Ekiya,Sharaf,Banerjee-Gupta,chauhanlogan@example.com,Referral,Healthcare,East,546249,17,2026-11-21
+Girish,Borde,Sathe Ltd,abava@example.net,Referral,Education,South,796389,17,2026-11-10
+Vamakshi,Narain,Dutta-Bhasin,yashvi76@example.net,Trade Show,IT,North,649121,20,2026-11-25
+Aashi,Palla,Mukhopadhyay-Dayal,sakshamganesan@example.net,Website,Retail,South,529404,3,2026-11-19
+Ganga,Bandi,Gala-Chahal,fmammen@example.org,Trade Show,Retail,South,599526,15,2026-11-13
+Daksh,Rajagopal,Kapur Ltd,isaacguha@example.net,Referral,IT,South,753571,18,2026-11-20
+Christopher,Jain,"Kota, Brar and Pingle",bhanumatiwali@example.net,Website,Healthcare,East,567077,4,2026-11-12
+Abdul,Babu,Morar PLC,kulkarnipratyush@example.com,Webinar,Retail,East,616479,9,2026-11-07
+Ayushman,Patel,Ganesh-Ramachandran,majumdardeepa@example.org,Cold Call,Retail,South,714100,9,2026-11-16
+Charles,Oza,Nath Ltd,meghanagulati@example.org,Cold Call,Finance,East,221241,1,2026-11-15
+Nidhi,Rao,Ravi PLC,yauvani03@example.net,Website,Retail,West,274682,16,2026-11-30
+Rayaan,Gour,Seshadri-Sahota,bchokshi@example.net,Trade Show,Retail,South,827048,18,2026-11-16
+Oni,Dua,Chakraborty-Talwar,sramanathan@example.org,Trade Show,IT,South,545401,20,2026-11-24
+Qabil,Tripathi,"Garg, Vig and Tailor",babujairaj@example.org,Webinar,Education,South,870910,4,2026-11-14
+Wridesh,Sarkar,"Tripathi, Som and Nayar",nchaudry@example.com,Trade Show,IT,North,932464,11,2026-11-16
+Teerth,Date,"Apte, Misra and Yadav",loganmodi@example.com,Trade Show,Finance,North,153919,18,2026-11-30
+Yahvi,Kalita,"Jain, Patel and Gara",bahadurjit06@example.org,Trade Show,Retail,North,141982,8,2026-11-18
+Hiral,Tank,Modi-Kaul,vdoshi@example.org,Website,Finance,South,631409,1,2026-11-09
+Hema,Khalsa,Sarraf LLC,pdhillon@example.net,Trade Show,Finance,North,235751,20,2026-11-22
+Vyanjana,Ramachandran,"Butala, Oak and Sethi",tanveerbaria@example.net,Website,IT,West,128957,4,2026-11-28
+Maya,Brahmbhatt,"Aggarwal, Palla and Raman",patrickpatla@example.net,Webinar,Finance,South,967693,6,2026-11-14
+Netra,Dhillon,Devi Ltd,evala@example.net,Referral,Education,East,386814,3,2026-11-29
+Waida,Vora,Rajagopal and Sons,charanbhatia@example.org,Webinar,Education,South,580458,8,2026-11-22
+Bahadurjit,Srinivas,Bose-Walia,abeer08@example.org,Webinar,Education,South,179221,1,2026-11-30
+Bhavika,Mander,"Oommen, Sharma and Loyal",leela31@example.com,Cold Call,IT,East,77223,9,2026-11-07
+Arin,Mutti,Swamy-Lala,jatinagate@example.org,Website,Education,East,843820,20,2026-11-18
+Zehaan,Merchant,"Salvi, Nagarajan and Banik",vamakshi08@example.net,Referral,Education,West,934293,11,2026-11-18
+Siddharth,Jani,"Sarna, Pant and Sethi",maya54@example.net,Webinar,Healthcare,North,913185,15,2026-11-09
+Omkaar,Sane,"Mammen, Iyengar and Warrior",qbarad@example.org,Referral,Healthcare,North,655393,3,2026-12-01
+Baghyawati,Natt,"Joshi, Walia and Goswami",vrinda14@example.org,Cold Call,Healthcare,East,670148,1,2026-11-14
+Umang,Baria,"Malhotra, Sarraf and Bose",aarna98@example.com,Cold Call,Retail,North,988659,15,2026-11-13
+Wakeeta,Bajwa,Subramaniam and Sons,ekapadkade@example.org,Referral,IT,South,791995,14,2026-11-09
+Dayita,Madan,"Vohra, Chatterjee and Krishnan",ira64@example.net,Trade Show,Retail,West,756995,17,2026-11-15
+Ishaan,Mittal,Choudhry Ltd,edyal@example.org,Webinar,Healthcare,South,925522,4,2026-11-24
+Siddharth,Sandhu,Kaur-Sharma,darika35@example.net,Webinar,Education,South,666146,6,2026-11-12
+Ishwar,Ramanathan,"Sami, Chandra and Shroff",harinakshithakur@example.com,Trade Show,Retail,South,433588,12,2026-12-03
+Rushil,Singh,Borde-Behl,rayaan39@example.com,Trade Show,Retail,West,897228,5,2026-11-09
+Hemani,Saha,"Balan, Krish and Atwal",sarafwarinder@example.net,Website,Education,East,485673,15,2026-11-20
+Farhan,Mane,"Sachar, Dyal and Goyal",jack60@example.net,Cold Call,Retail,West,817260,13,2026-11-11
+Atharv,Jayaraman,Bawa-Sekhon,aarnabuch@example.com,Referral,Finance,South,608424,12,2026-12-01
+Omisha,Ray,"Ravel, Balasubramanian and Goyal",krishnakeer@example.net,Webinar,Retail,West,445490,17,2026-11-19
+Udarsh,Rastogi,Mahajan Inc,phans@example.net,Referral,Finance,East,640607,18,2026-11-15
+Teerth,Parekh,"Swaminathan, Ratta and Devi",venkataramannidhi@example.org,Referral,Education,South,954488,4,2026-11-22
+Aishani,Yogi,"Palan, Krish and Kale",lakshmibabu@example.com,Trade Show,Education,North,851909,8,2026-11-12
+Harshil,Handa,Sidhu PLC,devanfalguni@example.org,Website,Finance,North,806321,6,2026-11-18
+Bhanumati,Parsa,Garde Inc,patrickkalla@example.org,Trade Show,Education,North,290977,12,2026-11-15
+Balhaar,Mani,Sachdev-Sinha,thakkarutkarsh@example.com,Webinar,Healthcare,North,127312,11,2026-11-09
+Dhruv,Grewal,"Chaudhuri, Sachar and Patil",hemalacharya@example.net,Trade Show,Retail,West,639567,5,2026-11-17
+Neelima,Bhatia,"Hans, Mandal and Agarwal",chandasara@example.org,Webinar,Finance,North,373047,0,2026-11-06
+Lipika,Munshi,Karan-Wable,pchopra@example.org,Trade Show,Finance,West,405136,3,2026-12-05
+David,Narayan,Dhar-Narang,upadhritijayaraman@example.net,Webinar,Finance,North,486236,18,2026-11-09
+Edhitha,Bawa,"Jani, Shenoy and Sharma",aradhana12@example.org,Cold Call,Education,East,534935,13,2026-11-22
+Wishi,Tandon,"Divan, Doctor and Badami",ekapur@example.org,Cold Call,Healthcare,North,743360,7,2026-11-17
+Wazir,Nagi,"Chandra, Ben and Puri",ekanilanka@example.net,Cold Call,IT,North,76499,12,2026-11-29
+Ekaraj,Shetty,Gara-Mane,zayyansamra@example.com,Webinar,Finance,North,668213,12,2026-12-05
+Ekbal,Wagle,"Dash, Sathe and Shere",gaurikabhasin@example.net,Cold Call,IT,South,144578,4,2026-11-23
+Sarthak,Varkey,Loke and Sons,vsathe@example.net,Trade Show,Education,West,62426,0,2026-11-20
+Rehaan,Iyengar,Ratta Group,senmeera@example.org,Cold Call,Finance,North,200616,6,2026-11-12
+Panini,Agate,Sane and Sons,atharvchokshi@example.net,Cold Call,Education,South,71741,0,2026-11-12
+Atharv,Raman,"Dugar, Kalita and Ramesh",pavani73@example.org,Cold Call,Education,North,760078,9,2026-11-15
+Laban,Gera,"Palla, Mitra and Nadkarni",krishnamurthyupasna@example.com,Referral,Retail,West,341668,5,2026-11-16
+Ishwar,Buch,"Rajagopal, Mani and Dube",qarindalal@example.org,Trade Show,IT,North,195893,4,2026-11-15
+Joshua,Johal,"Bansal, Bath and Menon",kannanfaraj@example.net,Trade Show,Education,West,807607,14,2026-11-18
+Barkha,Hans,"Keer, Mani and Mohanty",chandranbhakta@example.com,Website,Education,North,418948,13,2026-11-26
+Omkaar,Mistry,Kamdar-Buch,bedimekhala@example.com,Webinar,Healthcare,East,170465,8,2026-11-28
+Nirja,More,Handa-Upadhyay,yauvanipalla@example.org,Trade Show,Education,North,707386,2,2026-12-03
+Utkarsh,Pathak,Zacharia Group,nram@example.net,Website,Retail,North,526919,2,2026-11-15
+Indrajit,Dasgupta,Minhas-Ravi,udate@example.net,Cold Call,Healthcare,South,744447,10,2026-11-24
+Anthony,Kari,"Mitter, Pant and Comar",zayanyohannan@example.net,Trade Show,IT,West,436490,8,2026-11-14
+Ekapad,Suresh,Gera Ltd,jramachandran@example.org,Referral,Retail,East,509392,7,2026-11-24
+Sathvik,Handa,Srinivasan Ltd,dyalchandani@example.org,Website,Education,South,643643,15,2026-12-04
+Laban,Bhalla,Saini Group,hsarin@example.org,Referral,IT,East,178479,1,2026-11-12
+Triya,Choudhury,Sidhu-Mallick,amairasundaram@example.com,Website,Finance,North,442393,1,2026-11-13
+Caleb,Parikh,"Shenoy, Parekh and Iyengar",bhasinsneha@example.com,Website,Finance,North,997287,20,2026-11-21
+Ikbal,Konda,Saxena-Rege,odhaliwal@example.org,Website,IT,South,168152,4,2026-11-15
+Abdul,Sarma,"Sarkar, Garde and Chauhan",pallavi89@example.org,Referral,Finance,East,434914,18,2026-11-23
+Frado,Bedi,Aurora-Kumer,damini46@example.net,Referral,Retail,East,854150,11,2026-11-28
+Oni,Khatri,Pillai-Ghose,yochana46@example.com,Website,Healthcare,South,805917,20,2026-11-08
+Aarini,Nagy,"Doctor, Butala and Sem",gabayashvi@example.net,Cold Call,Finance,North,382731,16,2026-11-25
+Pavani,Sachdeva,Gara-Hegde,usani@example.org,Trade Show,Retail,North,468233,8,2026-11-25
+Yashasvi,Chad,"Chakrabarti, Sachdeva and Savant",wazirpathak@example.net,Cold Call,Healthcare,West,980702,7,2026-12-02
+Yagnesh,Behl,"Iyer, Varghese and Aggarwal",mparekh@example.org,Cold Call,Education,East,483174,1,2026-11-24
+Oscar,Dave,Sastry Ltd,ideep@example.net,Cold Call,Healthcare,East,520988,17,2026-11-26
+Darsh,Dhar,Parekh PLC,vrindakari@example.net,Referral,Education,East,279642,20,2026-11-29
+Abdul,Ravi,Kala Group,yashawininazareth@example.net,Webinar,Healthcare,East,749287,13,2026-11-23
+Jacob,Yogi,Om Group,eiravati45@example.com,Referral,Education,West,784891,11,2026-11-30
+Bachittar,Naidu,Mander-Thaman,adyalad@example.net,Cold Call,IT,North,826383,1,2026-11-15
+Ishaan,Rattan,"Om, Mangat and Doshi",bhargavaekalinga@example.com,Website,Retail,North,611957,11,2026-11-30
+Owen,Palla,"Borde, Sanghvi and Saini",mitradev@example.com,Website,Education,West,575721,4,2026-11-07
+Noah,Doshi,Kapadia-Narasimhan,naiknilima@example.net,Webinar,Finance,West,484153,1,2026-11-23
+Xavier,Doctor,"Dube, Dara and Dada",kashish90@example.net,Referral,Retail,South,88105,12,2026-11-17
+Jagrati,Dhar,Mohanty-Pingle,vaishnavibedi@example.com,Referral,Education,North,792470,3,2026-11-08
+Urvi,Khatri,Sha Ltd,unnati69@example.net,Website,Education,North,167996,13,2026-11-17
+Oviya,Krishna,Dube-Balakrishnan,gaurangsahni@example.com,Referral,IT,West,551554,17,2026-11-19
+Yashoda,Sha,Ganguly-Tandon,benjamin93@example.org,Webinar,Healthcare,West,935356,13,2026-12-01
+Maya,Purohit,Wadhwa-Datta,fsachdeva@example.org,Referral,Education,North,712288,16,2026-11-28
+Suhani,Thakur,Dani PLC,lrajagopal@example.org,Webinar,Finance,North,552811,11,2026-11-07
+Rishi,Sunder,Kunda-Sachdeva,manannadig@example.net,Website,Education,East,489033,10,2026-11-14
+Anika,Devan,Patel LLC,mitesh94@example.org,Website,Healthcare,East,418074,0,2026-11-13
+Dakshesh,Palla,"Sekhon, Prabhu and Kulkarni",bhavani79@example.com,Trade Show,Finance,East,225868,10,2026-12-02
+Warhi,Deo,"Raju, Bail and Tailor",wdua@example.com,Trade Show,Healthcare,North,100051,20,2026-12-05
+Zilmil,Sengupta,Rastogi and Sons,ekhalsa@example.org,Trade Show,Healthcare,North,719737,9,2026-11-07
+Nirja,Nigam,Mammen-Kala,bawawatika@example.org,Website,Finance,North,546580,7,2026-11-10
+Keya,Sastry,"Hegde, Virk and Sura",abeerdhar@example.net,Trade Show,IT,East,500797,3,2026-11-24
+Chakradhar,Sridhar,Sarna-Wali,aarav81@example.net,Cold Call,Retail,North,298728,12,2026-11-14
+Banjeet,Sehgal,Pradhan Ltd,rnazareth@example.com,Webinar,,North,390544,5,2026-11-30
+Eiravati,Jayaraman,Ahuja-Pathak,pbehl@example.net,Webinar,Healthcare,West,765551,17,2026-11-07
+Elijah,Padmanabhan,Gopal-Mammen,bhaktaurmi@example.net,Webinar,Finance,South,524978,17,2026-11-13
+Abeer,Dani,"Deol, Singhal and Sachar",chakrabartireyansh@example.net,Cold Call,Finance,East,695830,17,2026-11-09
+Amaira,Ramesh,"Bera, Sarma and Pai",falgunigokhale@example.org,Trade Show,Healthcare,North,145763,7,2026-11-27
+Mason,Tak,Peri Inc,raugayathri@example.net,Webinar,Education,North,585456,13,2026-11-27
+Harrison,Edwin,Mahal-Gola,bhavini09@example.org,Referral,IT,South,167348,0,2026-11-29
+Vasudha,Dubey,"Chaudhry, Gara and Kannan",sraja@example.net,Referral,Healthcare,North,426536,2,2026-11-21
+Omaja,Kala,Sant LLC,bansalvincent@example.com,Referral,Healthcare,South,770861,18,2026-11-27
+Urmi,Anne,Babu Group,echerian@example.org,Trade Show,Healthcare,West,905374,0,2026-11-30
+Siddharth,Kunda,Bahri Ltd,khannahritik@example.com,Webinar,Finance,East,647586,7,2026-11-28
+Caleb,Misra,Thaman Inc,krishmahajan@example.com,Webinar,Education,North,404366,19,2026-11-11
+Dhruv,Ramesh,"Bhavsar, Mangat and Sehgal",xaviersunder@example.net,Cold Call,Healthcare,South,103872,8,2026-11-20
+Vasudha,Dubey,Varughese PLC,bajwaijaya@example.net,Webinar,IT,North,902117,18,2026-11-25
+Aahana,Tara,Tandon LLC,qlala@example.org,Website,IT,North,634056,1,2026-11-10
+Saanvi,Jaggi,Rao-Dugal,prabhubenjamin@example.com,Cold Call,Healthcare,East,936486,5,2026-11-20
+Harita,Patla,Devan-Setty,mkota@example.org,Webinar,Retail,South,839759,7,2026-11-22
+Udyati,Rattan,Sangha-Jaggi,bsheth@example.org,Webinar,Education,West,325311,2,2026-11-14
+Ekavir,Rajagopal,Murthy and Sons,zashil62@example.net,Website,Education,East,581958,16,2026-11-19
+Kashish,Hegde,"Malhotra, Bhattacharyya and Bir",lallyagnesh@example.net,Webinar,Retail,West,611527,15,2026-11-25
+Aadhya,Parikh,Balay Ltd,maxissac@example.com,Cold Call,Healthcare,East,634195,1,2026-11-07
+Chandresh,Gokhale,"Panchal, Kamdar and Sanghvi",ogopal@example.org,Webinar,IT,West,701332,18,2026-11-06
+Devansh,Mohan,Narain-Gala,mbassi@example.com,Website,Healthcare,West,881161,15,2026-11-25
+Frado,Gokhale,Chand Ltd,bimala88@example.net,Cold Call,IT,East,475750,14,2026-11-08
+Patrick,Narayan,"Srinivasan, Pau and Aggarwal",sdugal@example.net,Webinar,Education,East,604718,1,2026-11-23
+Nimrat,Dubey,Bassi Ltd,jonathan42@example.org,Trade Show,Finance,South,276895,15,2026-11-06
+Vedhika,Sarma,Buch-Goswami,godaaayush@example.org,Cold Call,Retail,West,815054,3,2026-11-18
+Yadavi,Khalsa,Sandal Inc,vagate@example.org,Webinar,Education,South,752382,10,2026-12-01
+Daksha,Shan,Palla and Sons,jagatmukhopadhyay@example.org,Referral,IT,East,228386,18,2026-11-17
+Jeevika,Mallick,Aggarwal-Gaba,iraman@example.org,Webinar,Finance,East,511801,6,2026-11-11
+Manya,Kamdar,Borde-Varty,murtyijaya@example.net,Trade Show,Education,East,625458,15,2026-11-07
+Urmi,Kothari,Palan and Sons,ojasbhalla@example.com,Cold Call,Healthcare,South,312874,1,2026-11-29
+Rohan,Golla,"Grover, Dhawan and Nayar",wazir05@example.org,Webinar,Retail,North,744963,6,2026-11-28
+Varsha,Tiwari,"Tiwari, Sarna and Mann",mananradhakrishnan@example.org,Cold Call,Retail,East,806601,10,2026-11-09
+Agastya,Bali,"Dhar, Sahota and Banik",chasmum74@example.org,Trade Show,Finance,North,765706,10,2026-11-26
+Maanav,Devan,Rattan-Bhatia,jacobkale@example.net,Cold Call,Retail,East,296120,6,2026-11-08
+Utkarsh,Ratta,Wadhwa-Gade,nimrat39@example.net,Referral,Finance,East,861984,4,2026-11-18
+Leela,Maharaj,Kohli LLC,amrita66@example.net,Trade Show,IT,East,608623,13,2026-11-17
+Parth,Doctor,Khare Inc,aishaniviswanathan@example.net,Referral,Finance,South,182315,1,2026-11-27
+Yashasvi,Munshi,"Deshpande, Vohra and Parsa",naveen02@example.com,Website,Retail,South,921415,13,2026-11-06
+Zilmil,Sachar,"Sethi, Ghosh and Venkataraman",chakradharbawa@example.net,Cold Call,Finance,East,227487,4,2026-11-18
+Advika,Zacharia,Shroff-Chandran,ngoda@example.com,Cold Call,Education,North,176126,17,2026-11-14
+Dakshesh,Prabhu,Chad Inc,manan18@example.com,Website,IT,South,395824,13,2026-12-02
+Victor,Narayanan,"Varty, Dyal and Mitra",krishna19@example.com,Webinar,Finance,East,295536,18,2026-12-02
+Wakeeta,Chaudhari,Manda PLC,vaidyahardik@example.org,Trade Show,Retail,South,704911,2,2026-11-24
+Darpan,Batta,Ranganathan PLC,csheth@example.org,Website,Healthcare,South,399555,2,2026-11-06
+Warhi,Arora,Goyal-Halder,magarchaman@example.net,Cold Call,IT,East,58256,3,2026-12-05
+Qadim,Khare,Kapoor and Sons,majumdarchandani@example.com,Trade Show,Retail,South,518238,17,2026-11-25
+Gaurang,Ahuja,"Singhal, Sani and Thakur",bhandaridalaja@example.net,Trade Show,Education,South,536765,20,2026-11-09
+Omaja,Kala,Sant LLC,bansalvincent@example.com,Referral,Healthcare,South,770861,18,2026-11-27
+Varenya,Subramaniam,Hayer Group,nmahal@example.com,Website,Healthcare,South,794904,20,2026-11-22
+Chandresh,Pradhan,"Kala, Zachariah and Agate",sarasagar@example.org,Trade Show,Education,North,384617,7,2026-11-22
+Liam,Baral,"Shetty, Bhasin and Borde",abdulbhat@example.net,Website,Finance,West,122769,15,2026-11-29
+Falguni,Datta,Sen-Wason,abeersagar@example.net,Webinar,Education,East,302249,18,2026-11-22
+Riya,Mangal,"Shanker, Venkatesh and Karnik",shaabdul@example.net,Website,Retail,North,498945,11,2026-11-27
+Aishani,Puri,Pant Group,warhipingle@example.net,Referral,Finance,North,629720,20,2026-12-04
+Xavier,Bala,Dixit-Sharaf,gaurangimistry@example.org,Website,IT,East,336488,3,2026-11-12
+Mitali,Ganguly,"Murthy, Prashad and Kale",baljiwan94@example.com,Cold Call,Finance,East,274116,2,2026-11-23
+Chaitanya,Natarajan,"Rau, Swamy and Mody",chaman64@example.org,Trade Show,Finance,South,770767,0,2026-11-30
+Anay,Mitra,Viswanathan-Bandi,nicholas02@example.org,Webinar,Healthcare,East,645361,6,2026-11-10
+Devansh,Sarkar,Mitter PLC,xbadal@example.com,Webinar,Finance,North,359380,14,2026-11-30
+Rachana,Chand,Devan-Bali,zarna70@example.net,Referral,Retail,West,435191,16,2026-11-08
+Rajata,Chawla,Kala-Sen,zgarg@example.net,Cold Call,Finance,West,383193,19,2026-11-23
+Amara,Barman,"Mane, Choudhury and Kalla",harinichanda@example.net,Referral,Retail,North,137336,13,2026-12-02
+Triveni,Madan,Sodhi-Hayre,chandresh28@example.org,Cold Call,Healthcare,East,910394,7,2026-11-29
+Priya,Goda,Goda LLC,shari@example.com,Website,Education,South,582623,3,2026-12-03
+Mahika,Halder,Barman-Comar,nicholas70@example.net,Website,Retail,North,978214,20,2026-12-01
+Hiral,Chakraborty,Gera Inc,lohit19@example.com,Website,Healthcare,East,58474,16,2026-11-24
+Vanya,Varma,Saran PLC,wrideshdani@example.org,Referral,Healthcare,North,722324,15,2026-11-19
+Upkaar,Handa,Chawla Inc,upasna91@example.com,Website,Healthcare,South,271321,5,2026-12-04
+Urishilla,Kala,Keer and Sons,tara02@example.org,Website,Education,West,527463,10,2026-11-24
+Christopher,Goda,Wali-Rana,chandani63@example.net,Trade Show,Healthcare,East,670298,0,2026-11-14
+Saanvi,Mittal,"Dhar, Saran and Raju",vincent54@example.com,Website,,West,784764,10,2026-11-20
+Theodore,Choudhury,Joshi LLC,itaneja@example.net,Webinar,Retail,North,958479,20,2026-11-08
+Peter,Choudhry,Ramachandran and Sons,diyamodi@example.net,Website,Healthcare,East,468084,4,2026-12-02
+Charles,Mani,"Sibal, Nagy and Yogi",riyengar@example.com,Webinar,Education,South,486646,2,2026-11-22
+Hritik,Jhaveri,Suresh Inc,lmohanty@example.com,Trade Show,Retail,West,964373,8,2026-11-12
+Oni,Khare,"Virk, Sarkar and Dass",atwalabhiram@example.org,Trade Show,IT,East,530292,20,2026-11-08
+Ranbir,Dube,Karnik Group,gadejanani@example.net,Cold Call,Education,East,854092,18,2026-11-20
+Vincent,Ray,Sabharwal-Kibe,bahadurjit68@example.com,Referral,Education,South,517432,11,2026-11-21
+Vasudha,Naik,Venkataraman-Bail,mohammedcheema@example.com,Cold Call,Finance,East,475800,17,2026-11-20
+Zayyan,Parsa,Bhardwaj-Shankar,sodhikalpit@example.net,Website,Healthcare,South,444956,20,2026-11-22
+Warhi,Wali,Oak LLC,khuranaabeer@example.net,Website,Retail,South,630822,13,2026-11-11
+Yash,Goyal,Buch-Aggarwal,kalabaljiwan@example.net,Webinar,Finance,East,536706,15,2026-12-04
+Abeer,Chacko,Nath-Aggarwal,liambumb@example.net,Website,Finance,West,729776,8,2026-11-20
+Rushil,Gole,"Ganesan, Bajwa and Mangat",maanas90@example.org,Webinar,Healthcare,West,205132,13,2026-11-26
+Ria,Raghavan,"Suresh, Sastry and Dasgupta",tkota@example.net,Webinar,Retail,South,550905,2,2026-11-22
+Ojas,Khare,Palla PLC,jaisuri@example.com,Trade Show,IT,West,645370,4,2026-12-05
+Urvi,Loke,Sachdev Group,leena61@example.org,Website,IT,East,719883,6,2026-11-19
+Peter,Memon,Bala-Gera,npandya@example.org,Cold Call,Education,South,365029,10,2026-11-13
+George,Din,Verma-Gade,fariqrajagopal@example.org,Referral,Retail,West,730714,10,2026-11-12
+Bhavika,Rajagopal,"Dugal, Bose and Mahajan",amisra@example.net,Referral,,East,921662,2,2026-11-06
+Harrison,Dhillon,"Nath, Nagy and Swamy",fariq15@example.net,Webinar,Education,East,120966,16,2026-11-13
+Yashawini,Chaudhari,"Dewan, Jani and Kade",tatadarpan@example.net,Website,Healthcare,West,346668,8,2026-12-03
+Warinder,Rout,"Bahri, Rau and Minhas",arunima23@example.org,Cold Call,,East,184568,17,2026-12-04
+Champak,Dube,Gulati Ltd,samarsinghal@example.net,Trade Show,Finance,West,632851,15,2026-11-13
+Adweta,Chana,Swaminathan Inc,darpanraju@example.com,Referral,Finance,North,235679,14,2026-11-17
+Banjeet,Mannan,Modi Ltd,lhora@example.net,Cold Call,Retail,South,886507,12,2026-11-10
+Warhi,Wali,Oak LLC,khuranaabeer@example.net,Website,Retail,South,630822,13,2026-11-11
+Yochana,Goyal,"Mani, Wali and Varkey",nandachaitanya@example.com,Website,Healthcare,West,762526,17,2026-12-04
+Megha,Ahluwalia,Chahal Group,janyachana@example.net,Cold Call,IT,North,143972,11,2026-11-30
+Rajata,Balasubramanian,Varma-Mangal,maanas75@example.net,Webinar,Healthcare,East,233781,20,2026-12-05
+Ekanta,Kakar,"Brar, Master and Dixit",khuranacharan@example.com,Webinar,IT,North,60142,4,2026-11-07
+Yochana,Chahal,Khurana LLC,raogautam@example.org,Trade Show,Education,East,933456,18,2026-11-07
+Kavya,Sami,Thaker and Sons,champak29@example.net,Webinar,Education,South,545793,12,2026-11-25
+Bishakha,Kibe,"Mall, Varghese and Sarkar",ekiya70@example.net,Cold Call,Healthcare,North,641240,6,2026-11-16
+Ekapad,Rau,"Soman, Kari and Balasubramanian",kashyapekbal@example.org,Webinar,Retail,South,297507,3,2026-11-16
+Vedhika,Rajagopal,Sha-Khurana,anayganesan@example.com,Cold Call,Retail,East,761875,19,2026-11-29
+Nitara,Zachariah,"Kadakia, Mistry and Merchant",agastyabarman@example.com,Referral,Retail,South,888202,16,2026-11-16
+Theodore,Chana,"Vyas, Vaidya and Banerjee",utalwar@example.net,Cold Call,Healthcare,East,930266,12,2026-11-13
+Chandani,Ravi,Krishna-Misra,vartyidika@example.com,Cold Call,Healthcare,West,669755,12,2026-11-18
+Mekhala,Dave,Manne Group,zachariahijaya@example.org,Webinar,Retail,North,851368,17,2026-11-22
+Ryan,Hans,"Warrior, Loyal and Andra",sureshmitali@example.org,Trade Show,Healthcare,West,594098,14,2026-11-07
+Qasim,Ganesan,Nazareth LLC,valanathaniel@example.net,Webinar,IT,South,622092,1,2026-11-06
+Azad,Ghosh,Pant-Saran,yganesan@example.com,Referral,Healthcare,West,895664,9,2026-11-30
+Yauvani,Bhagat,"Pandit, Sibal and Barman",adweta81@example.com,Trade Show,Finance,West,525679,11,2026-11-19
+Janani,Seshadri,Sama-Sha,hbhatnagar@example.org,Website,Healthcare,East,210053,15,2026-11-23
+Harish,Gandhi,"Handa, Guha and Pant",oshenoy@example.com,Cold Call,Retail,West,822882,18,2026-11-12
+Aahana,Tara,Tandon LLC,qlala@example.org,Website,IT,North,634056,1,2026-11-10
+Sanya,Magar,Buch PLC,udant39@example.org,Trade Show,Education,East,540110,17,2026-11-16
+Falan,Goyal,Sodhi-Dada,meghatalwar@example.com,Webinar,Education,West,937938,7,2026-11-16
+Hritik,Tella,Saha-Garg,yogilakshmi@example.org,Website,IT,South,949308,14,2026-11-18
+Ishanvi,D’Alia,Kale-Din,abdulramaswamy@example.org,Referral,Education,East,606639,16,2026-11-10
+Pavani,Rattan,"Natarajan, Gopal and Aurora",sainilajita@example.net,Referral,IT,East,490467,17,2026-12-03
+Gunbir,Arora,"Char, Basu and Bajwa",orinder77@example.com,Referral,Healthcare,East,937025,2,2026-12-01
+Hemani,Hayer,Nagar-Upadhyay,bmisra@example.org,Webinar,Healthcare,West,724751,10,2026-12-05
+Zansi,Zachariah,Sood-Panchal,gauri70@example.org,Cold Call,Finance,West,716311,2,2026-11-28
+Luke,Walia,Ganguly and Sons,senguptaadvik@example.org,Trade Show,Finance,East,896934,10,2026-11-13
+Vinaya,Sengupta,"Saran, Ganesh and Mitra",varmaowen@example.org,Webinar,Healthcare,North,384198,8,2026-11-20
+Jatin,Goyal,Basak-Verma,vhora@example.com,Webinar,Finance,North,635181,13,2026-12-02
+Ekavir,Raj,Minhas-Kade,bhatiaanita@example.net,Cold Call,Finance,East,138374,1,2026-11-12
+Wahab,Sodhi,"Sarna, Walia and Mutti",fariq43@example.net,Website,Healthcare,West,433713,1,2026-12-02
+Aayush,Date,"Shanker, Varma and Lal",suralka@example.org,Webinar,Retail,North,532087,2,2026-11-17
+Hardik,Cheema,Nayar and Sons,luckyravel@example.com,Trade Show,Finance,West,211745,5,2026-11-21
+Ekavir,Nath,"Kata, Sahni and Yogi",megha31@example.org,Referral,Education,North,463160,18,2026-11-25
+Timothy,Cheema,Wali-Sant,ywable@example.net,Cold Call,Healthcare,West,364313,15,2026-11-14
+Naksh,Devan,Nazareth-Som,dayamai93@example.org,Trade Show,Finance,South,961022,4,2026-11-17
+Zehaan,Sunder,Gera Inc,zayyan09@example.com,Trade Show,Finance,South,533550,20,2026-11-25
+Vanya,Date,Koshy Ltd,hmall@example.net,Webinar,Education,South,195129,10,2026-11-28
+Advika,Luthra,Kumar Ltd,nmaster@example.org,Referral,Healthcare,East,987980,14,2026-11-21
+Patrick,Sahota,"Brar, Pal and Bahl",eta04@example.org,Trade Show,Education,North,164682,7,2026-11-26
+Gunbir,Behl,"Jhaveri, Basu and Dua",zansirajagopal@example.com,Webinar,IT,East,467500,15,2026-11-11
+Devika,Amble,"Dayal, Vaidya and Dalal",tanveer94@example.net,Referral,Healthcare,East,449407,19,2026-11-26
+Naveen,Talwar,"Bhatia, Sachdeva and Grover",hmangat@example.net,Website,Education,West,465922,6,2026-12-05
+Hamsini,Date,Khalsa Ltd,lakshit26@example.net,Cold Call,Healthcare,East,482227,8,2026-11-09
+Yasti,Sachdev,Kaul-Issac,ramachandrannihal@example.com,Webinar,Education,West,483321,1,2026-11-24
+Vanya,Thakur,Dada-Dugar,baliyachana@example.com,Trade Show,IT,West,452569,14,2026-11-28
+Forum,Seth,Deshmukh-Chand,enath@example.org,Website,Healthcare,West,462509,5,2026-11-22
+Faraj,Hayer,"Prasad, Pillai and Barman",mason24@example.com,Cold Call,Retail,West,206219,10,2026-11-08
+Wahab,Sampath,Goswami PLC,ekaraj35@example.org,Webinar,IT,East,649538,9,2026-11-06
+Mohammed,Nagar,Samra Ltd,csane@example.com,Cold Call,Healthcare,North,86554,2,2026-11-15
+Anita,Anand,"Pradhan, Narula and Sandal",vaishnavigoel@example.net,Trade Show,Retail,East,84225,7,2026-12-02
+Mitali,Keer,Chad LLC,sloke@example.org,Cold Call,Finance,West,792866,13,2026-11-13
+Anya,Bava,"Mammen, Arya and Narasimhan",karniksamar@example.com,Webinar,Education,East,175200,16,2026-11-24
+Charita,Gill,"Gala, Setty and Chander",nagyudarsh@example.net,Trade Show,IT,South,355323,14,2026-11-08
+Omisha,Kala,Roy-Gour,naveenbora@example.org,Webinar,Healthcare,North,353915,9,2026-11-28
+Mugdha,Padmanabhan,"Mammen, Tank and Khare",divanoni@example.com,Referral,Finance,West,70053,7,2026-11-23
